@@ -1,0 +1,17 @@
+﻿Dashboard,Worksheet,Source,Dimensions,Measure,Mark
+01 Plan performance,Paid per member month,Population,PlanYear,PaidPMPM,Bar
+01 Plan performance,"Emergency visits per 1,000 member-years",Population,Region / PlanYear,EDRate,Bar
+01 Plan performance,PMPM trend by service month,Population,MonthLabel,PaidPMPM,Line
+01 Plan performance,Plan payments by product,Population,Plan / PlanYear,Payments,Bar
+02 Cost bridge,Change in paid PMPM by service,Bridge,Service,NetChange,Bar
+02 Cost bridge,Current PMPM by service,Bridge,Service,CurrentPMPM,Bar
+02 Cost bridge,Effect of changing utilization,Bridge,Service,UseEffect,Bar
+02 Cost bridge,Effect of unit cost and mix,Bridge,Service,PriceMixEffect,Bar
+03 Denial review,Denial rate by service,Review,Service / PlanYear,DeniedShare,Bar
+03 Denial review,Authorization denials,Review,Service / PlanYear,AuthDenied,Bar
+03 Denial review,Denied claims by service,Review,Service / PlanYear,Denied,Bar
+03 Denial review,Average processing days,Review,Service / PlanYear,MeanDays,Bar
+04 Member spending,Paid PMPM by age,Members,AgeBand / PlanYear,AgePMPM,Bar
+04 Member spending,Members above the spending threshold,Members,AgeBand / PlanYear,HighMembers,Bar
+04 Member spending,High spend share of payments,Members,AgeBand / PlanYear,SpendShare,Bar
+04 Member spending,High spend share of members,Members,AgeBand / PlanYear,HighShare,Bar

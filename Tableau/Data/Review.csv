@@ -1,0 +1,719 @@
+﻿PlanYear,Service,Facility,Plan,Region,FinalClaims,Denied,AuthDenied,CodingDenied,DocumentDenied,EligibilityDenied,Payments,PaidEvents,ProcessingDays
+2024,Emergency,Network 01,Core,Central,9,2,1,0,0,1,6662.21,7,125
+2024,Emergency,Network 01,Core,Coastal,12,1,0,1,0,0,11619.91,11,231
+2024,Emergency,Network 01,Core,North,10,0,0,0,0,0,11157.49,10,133
+2024,Emergency,Network 01,Plus,Central,11,1,0,0,0,1,13191.89,10,184
+2024,Emergency,Network 01,Plus,Coastal,20,0,0,0,0,0,27393.59,20,397
+2024,Emergency,Network 01,Plus,North,7,1,0,0,1,0,7439.44,6,126
+2024,Emergency,Network 02,Core,Central,2,0,0,0,0,0,1811.04,2,49
+2024,Emergency,Network 02,Core,Coastal,19,2,0,1,1,0,17461.5,17,335
+2024,Emergency,Network 02,Core,North,15,2,1,1,0,0,15069.47,13,246
+2024,Emergency,Network 02,Plus,Central,9,1,1,0,0,0,12477.92,8,129
+2024,Emergency,Network 02,Plus,Coastal,7,1,0,0,1,0,7866.25,6,103
+2024,Emergency,Network 02,Plus,North,10,1,0,0,1,0,11849.21,9,226
+2024,Emergency,Network 03,Core,Central,16,1,1,0,0,0,17325.44,15,307
+2024,Emergency,Network 03,Core,Coastal,12,1,0,1,0,0,12514.42,11,190
+2024,Emergency,Network 03,Core,North,8,1,0,0,0,1,8265.63,7,125
+2024,Emergency,Network 03,Plus,Central,12,2,0,1,1,0,12790.78,10,234
+2024,Emergency,Network 03,Plus,Coastal,12,0,0,0,0,0,15788.7,12,269
+2024,Emergency,Network 03,Plus,North,10,0,0,0,0,0,13011.79,10,127
+2024,Emergency,Network 04,Core,Central,10,0,0,0,0,0,11902.77,10,161
+2024,Emergency,Network 04,Core,Coastal,14,0,0,0,0,0,14630.26,14,227
+2024,Emergency,Network 04,Core,North,7,0,0,0,0,0,7703.9,7,142
+2024,Emergency,Network 04,Plus,Central,7,1,1,0,0,0,7563.27,6,136
+2024,Emergency,Network 04,Plus,Coastal,4,0,0,0,0,0,6395.31,4,67
+2024,Emergency,Network 04,Plus,North,16,0,0,0,0,0,22555.3,16,331
+2024,Emergency,Network 05,Core,Central,17,1,0,1,0,0,19760.82,16,300
+2024,Emergency,Network 05,Core,Coastal,9,1,0,0,1,0,10471.13,8,104
+2024,Emergency,Network 05,Core,North,7,0,0,0,0,0,7758.34,7,120
+2024,Emergency,Network 05,Plus,Central,15,1,0,0,0,1,16913.62,14,321
+2024,Emergency,Network 05,Plus,Coastal,12,1,1,0,0,0,12426.47,11,174
+2024,Emergency,Network 05,Plus,North,9,1,1,0,0,0,10370.45,8,139
+2024,Emergency,Network 06,Core,Central,14,1,1,0,0,0,14698.57,13,290
+2024,Emergency,Network 06,Core,Coastal,9,0,0,0,0,0,10325.65,9,135
+2024,Emergency,Network 06,Core,North,17,1,1,0,0,0,20212.94,16,375
+2024,Emergency,Network 06,Plus,Central,6,0,0,0,0,0,7822.19,6,140
+2024,Emergency,Network 06,Plus,Coastal,21,0,0,0,0,0,27282.18,21,332
+2024,Emergency,Network 06,Plus,North,10,0,0,0,0,0,13780.12,10,203
+2024,Emergency,Network 07,Core,Central,12,0,0,0,0,0,13836.46,12,220
+2024,Emergency,Network 07,Core,Coastal,11,0,0,0,0,0,12015.39,11,221
+2024,Emergency,Network 07,Core,North,12,0,0,0,0,0,13178.55,12,208
+2024,Emergency,Network 07,Plus,Central,13,0,0,0,0,0,18082.52,13,246
+2024,Emergency,Network 07,Plus,Coastal,9,0,0,0,0,0,10964.66,9,165
+2024,Emergency,Network 07,Plus,North,12,0,0,0,0,0,17334.2,12,246
+2024,Emergency,Network 08,Core,Central,13,0,0,0,0,0,13856.98,13,251
+2024,Emergency,Network 08,Core,Coastal,8,2,0,0,2,0,7346.39,6,101
+2024,Emergency,Network 08,Core,North,10,1,1,0,0,0,10530.07,9,173
+2024,Emergency,Network 08,Plus,Central,6,2,1,0,1,0,4997.57,4,87
+2024,Emergency,Network 08,Plus,Coastal,14,1,0,1,0,0,17759.23,13,308
+2024,Emergency,Network 08,Plus,North,4,0,0,0,0,0,4884.31,4,86
+2024,Emergency,Network 09,Core,Central,11,1,0,0,0,1,10289.51,10,217
+2024,Emergency,Network 09,Core,Coastal,10,1,0,0,0,1,9433.73,9,203
+2024,Emergency,Network 09,Core,North,11,1,1,0,0,0,12222.1,10,276
+2024,Emergency,Network 09,Plus,Central,9,0,0,0,0,0,10641.91,9,205
+2024,Emergency,Network 09,Plus,Coastal,10,0,0,0,0,0,14337.11,10,181
+2024,Emergency,Network 09,Plus,North,9,0,0,0,0,0,12470.51,9,157
+2024,Emergency,Network 10,Core,Central,12,2,0,0,1,1,11709.73,10,230
+2024,Emergency,Network 10,Core,Coastal,12,1,0,1,0,0,12785.72,11,160
+2024,Emergency,Network 10,Core,North,11,1,0,0,0,1,10954.89,10,228
+2024,Emergency,Network 10,Plus,Central,12,1,0,1,0,0,15211.72,11,196
+2024,Emergency,Network 10,Plus,Coastal,10,2,2,0,0,0,9086.16,8,148
+2024,Emergency,Network 10,Plus,North,12,0,0,0,0,0,14325.4,12,222
+2024,Emergency,Network 11,Core,Central,11,0,0,0,0,0,13695.03,11,158
+2024,Emergency,Network 11,Core,Coastal,8,0,0,0,0,0,10378.77,8,128
+2024,Emergency,Network 11,Core,North,4,0,0,0,0,0,3589.77,4,59
+2024,Emergency,Network 11,Plus,Central,11,0,0,0,0,0,14505.41,11,157
+2024,Emergency,Network 11,Plus,Coastal,9,2,1,0,0,1,9480.8,7,161
+2024,Emergency,Network 11,Plus,North,10,0,0,0,0,0,14540.11,10,164
+2024,Emergency,Network 12,Core,Central,8,0,0,0,0,0,10793.75,8,131
+2024,Emergency,Network 12,Core,Coastal,3,1,0,1,0,0,2472.88,2,89
+2024,Emergency,Network 12,Core,North,8,2,0,1,0,1,6495.47,6,129
+2024,Emergency,Network 12,Plus,Central,10,2,1,1,0,0,10009.76,8,199
+2024,Emergency,Network 12,Plus,Coastal,6,0,0,0,0,0,8854.45,6,110
+2024,Emergency,Network 12,Plus,North,11,1,1,0,0,0,14598.78,10,182
+2024,Imaging,Network 01,Core,Central,28,4,0,0,3,1,12663.31,24,492
+2024,Imaging,Network 01,Core,Coastal,13,0,0,0,0,0,6694.73,13,265
+2024,Imaging,Network 01,Core,North,20,2,2,0,0,0,8149.61,18,352
+2024,Imaging,Network 01,Plus,Central,16,4,0,1,3,0,6062.15,12,287
+2024,Imaging,Network 01,Plus,Coastal,21,2,0,1,0,1,11189.53,19,446
+2024,Imaging,Network 01,Plus,North,12,0,0,0,0,0,6347.7,12,166
+2024,Imaging,Network 02,Core,Central,22,0,0,0,0,0,11670.7,22,398
+2024,Imaging,Network 02,Core,Coastal,22,0,0,0,0,0,10747.72,22,310
+2024,Imaging,Network 02,Core,North,28,1,0,0,1,0,13478.45,27,473
+2024,Imaging,Network 02,Plus,Central,18,2,1,1,0,0,9516.67,16,283
+2024,Imaging,Network 02,Plus,Coastal,21,0,0,0,0,0,12885.65,21,343
+2024,Imaging,Network 02,Plus,North,21,1,0,0,1,0,11669.56,20,407
+2024,Imaging,Network 03,Core,Central,22,1,0,1,0,0,11080.04,21,335
+2024,Imaging,Network 03,Core,Coastal,28,5,1,0,2,2,11865.76,23,490
+2024,Imaging,Network 03,Core,North,17,0,0,0,0,0,8246.03,17,357
+2024,Imaging,Network 03,Plus,Central,26,2,0,1,0,1,13896.87,24,558
+2024,Imaging,Network 03,Plus,Coastal,9,0,0,0,0,0,5470.86,9,165
+2024,Imaging,Network 03,Plus,North,18,2,1,0,1,0,9682.11,16,324
+2024,Imaging,Network 04,Core,Central,25,2,1,1,0,0,12172.19,23,514
+2024,Imaging,Network 04,Core,Coastal,29,0,0,0,0,0,14230.58,29,507
+2024,Imaging,Network 04,Core,North,15,1,1,0,0,0,7069.24,14,246
+2024,Imaging,Network 04,Plus,Central,19,0,0,0,0,0,11413.87,19,303
+2024,Imaging,Network 04,Plus,Coastal,17,1,0,1,0,0,9074.58,16,291
+2024,Imaging,Network 04,Plus,North,26,3,2,0,1,0,13716.61,23,393
+2024,Imaging,Network 05,Core,Central,23,3,1,2,0,0,9581.22,20,462
+2024,Imaging,Network 05,Core,Coastal,12,1,0,1,0,0,5964.78,11,218
+2024,Imaging,Network 05,Core,North,24,2,0,2,0,0,11223.95,22,495
+2024,Imaging,Network 05,Plus,Central,29,1,0,0,1,0,16697.15,28,537
+2024,Imaging,Network 05,Plus,Coastal,17,1,0,0,1,0,9080.89,16,282
+2024,Imaging,Network 05,Plus,North,22,3,2,0,1,0,10821.89,19,336
+2024,Imaging,Network 06,Core,Central,21,2,0,0,1,1,10243.01,19,329
+2024,Imaging,Network 06,Core,Coastal,15,1,0,0,0,1,6386.09,14,275
+2024,Imaging,Network 06,Core,North,20,1,1,0,0,0,9984.17,19,295
+2024,Imaging,Network 06,Plus,Central,26,2,0,0,2,0,13986.34,24,479
+2024,Imaging,Network 06,Plus,Coastal,18,4,3,1,0,0,9209.94,14,300
+2024,Imaging,Network 06,Plus,North,18,0,0,0,0,0,11197.32,18,359
+2024,Imaging,Network 07,Core,Central,24,0,0,0,0,0,12576.67,24,475
+2024,Imaging,Network 07,Core,Coastal,22,1,0,0,0,1,11821.19,21,313
+2024,Imaging,Network 07,Core,North,13,0,0,0,0,0,6979.46,13,217
+2024,Imaging,Network 07,Plus,Central,28,1,0,0,1,0,15227.27,27,545
+2024,Imaging,Network 07,Plus,Coastal,22,1,0,0,0,1,12729.31,21,399
+2024,Imaging,Network 07,Plus,North,21,1,0,0,0,1,11760.88,20,361
+2024,Imaging,Network 08,Core,Central,18,2,0,1,0,1,8542.31,16,353
+2024,Imaging,Network 08,Core,Coastal,19,2,1,0,0,1,8672.55,17,280
+2024,Imaging,Network 08,Core,North,26,1,0,0,1,0,12693.71,25,572
+2024,Imaging,Network 08,Plus,Central,21,1,0,0,1,0,11767.24,20,427
+2024,Imaging,Network 08,Plus,Coastal,24,2,0,1,1,0,13754.82,22,410
+2024,Imaging,Network 08,Plus,North,23,0,0,0,0,0,13962.66,23,437
+2024,Imaging,Network 09,Core,Central,27,1,0,0,1,0,13777.27,26,483
+2024,Imaging,Network 09,Core,Coastal,18,1,0,0,1,0,9034.73,17,373
+2024,Imaging,Network 09,Core,North,18,0,0,0,0,0,9392.97,18,411
+2024,Imaging,Network 09,Plus,Central,19,1,0,1,0,0,10340.98,18,394
+2024,Imaging,Network 09,Plus,Coastal,25,1,1,0,0,0,15174.98,24,407
+2024,Imaging,Network 09,Plus,North,23,1,1,0,0,0,12957.6,22,414
+2024,Imaging,Network 10,Core,Central,19,1,0,1,0,0,10152.58,18,377
+2024,Imaging,Network 10,Core,Coastal,18,0,0,0,0,0,9880.57,18,333
+2024,Imaging,Network 10,Core,North,26,2,1,1,0,0,12404.09,24,384
+2024,Imaging,Network 10,Plus,Central,11,1,1,0,0,0,5919.47,10,165
+2024,Imaging,Network 10,Plus,Coastal,24,1,0,0,1,0,14481.51,23,390
+2024,Imaging,Network 10,Plus,North,26,1,0,0,1,0,15752.48,25,411
+2024,Imaging,Network 11,Core,Central,19,1,0,1,0,0,9681.15,18,363
+2024,Imaging,Network 11,Core,Coastal,30,0,0,0,0,0,16392.5,30,504
+2024,Imaging,Network 11,Core,North,17,0,0,0,0,0,7866.75,17,232
+2024,Imaging,Network 11,Plus,Central,16,1,0,1,0,0,9766.71,15,326
+2024,Imaging,Network 11,Plus,Coastal,19,1,1,0,0,0,10921.01,18,386
+2024,Imaging,Network 11,Plus,North,18,3,1,1,0,1,9513.52,15,343
+2024,Imaging,Network 12,Core,Central,17,1,0,0,1,0,8933.86,16,251
+2024,Imaging,Network 12,Core,Coastal,23,3,0,2,0,1,9964.15,20,473
+2024,Imaging,Network 12,Core,North,21,1,0,0,0,1,10502.75,20,378
+2024,Imaging,Network 12,Plus,Central,24,3,0,1,2,0,14477.82,21,431
+2024,Imaging,Network 12,Plus,Coastal,17,2,0,0,2,0,10014.13,15,356
+2024,Imaging,Network 12,Plus,North,23,2,1,0,0,1,12824.55,21,467
+2024,Inpatient,Network 01,Core,Central,6,0,0,0,0,0,80795.96,6,136
+2024,Inpatient,Network 01,Core,Coastal,4,1,0,1,0,0,36510.23,3,85
+2024,Inpatient,Network 01,Core,North,2,0,0,0,0,0,25298.35,2,52
+2024,Inpatient,Network 01,Plus,Central,4,0,0,0,0,0,52283.42,4,66
+2024,Inpatient,Network 01,Plus,Coastal,3,0,0,0,0,0,53296.58,3,81
+2024,Inpatient,Network 01,Plus,North,2,0,0,0,0,0,27069.69,2,41
+2024,Inpatient,Network 02,Core,Central,3,1,0,0,1,0,19360.17,2,37
+2024,Inpatient,Network 02,Core,Coastal,1,0,0,0,0,0,10570.82,1,9
+2024,Inpatient,Network 02,Core,North,8,0,0,0,0,0,97175.93,8,121
+2024,Inpatient,Network 02,Plus,Central,3,0,0,0,0,0,46433.26,3,31
+2024,Inpatient,Network 02,Plus,Coastal,4,0,0,0,0,0,63213.64,4,108
+2024,Inpatient,Network 02,Plus,North,5,0,0,0,0,0,60818.16,5,110
+2024,Inpatient,Network 03,Core,Central,4,0,0,0,0,0,51004.33,4,90
+2024,Inpatient,Network 03,Core,Coastal,2,0,0,0,0,0,25507.63,2,53
+2024,Inpatient,Network 03,Core,North,1,0,0,0,0,0,15225.19,1,7
+2024,Inpatient,Network 03,Plus,Central,6,0,0,0,0,0,67172.82,6,85
+2024,Inpatient,Network 03,Plus,Coastal,4,1,1,0,0,0,40380.04,3,89
+2024,Inpatient,Network 03,Plus,North,3,1,0,0,1,0,33412.88,2,61
+2024,Inpatient,Network 04,Core,Central,2,0,0,0,0,0,32294.3,2,43
+2024,Inpatient,Network 04,Core,Coastal,5,0,0,0,0,0,59685.78,5,54
+2024,Inpatient,Network 04,Core,North,4,0,0,0,0,0,47530.17,4,60
+2024,Inpatient,Network 04,Plus,Central,3,0,0,0,0,0,33095.36,3,57
+2024,Inpatient,Network 04,Plus,Coastal,3,0,0,0,0,0,55762.64,3,51
+2024,Inpatient,Network 04,Plus,North,2,0,0,0,0,0,23236.17,2,13
+2024,Inpatient,Network 05,Core,Central,4,0,0,0,0,0,53414.71,4,92
+2024,Inpatient,Network 05,Core,Coastal,2,0,0,0,0,0,29733.57,2,26
+2024,Inpatient,Network 05,Core,North,6,0,0,0,0,0,84241.85,6,106
+2024,Inpatient,Network 05,Plus,Central,5,0,0,0,0,0,67207.21,5,70
+2024,Inpatient,Network 05,Plus,Coastal,6,0,0,0,0,0,106491.36,6,108
+2024,Inpatient,Network 05,Plus,North,4,0,0,0,0,0,71768.87,4,100
+2024,Inpatient,Network 06,Core,Central,3,0,0,0,0,0,33744.68,3,33
+2024,Inpatient,Network 06,Core,Coastal,6,0,0,0,0,0,89734.0,6,70
+2024,Inpatient,Network 06,Core,North,6,0,0,0,0,0,93719.61,6,110
+2024,Inpatient,Network 06,Plus,Central,6,1,0,0,0,1,73432.35,5,145
+2024,Inpatient,Network 06,Plus,Coastal,7,1,0,0,1,0,92055.83,6,143
+2024,Inpatient,Network 06,Plus,North,3,0,0,0,0,0,50971.62,3,41
+2024,Inpatient,Network 07,Core,Central,4,0,0,0,0,0,56081.26,4,74
+2024,Inpatient,Network 07,Core,Coastal,4,0,0,0,0,0,50974.18,4,69
+2024,Inpatient,Network 07,Core,North,2,1,0,1,0,0,11147.26,1,56
+2024,Inpatient,Network 07,Plus,Central,2,0,0,0,0,0,29068.86,2,57
+2024,Inpatient,Network 07,Plus,Coastal,4,0,0,0,0,0,67691.71,4,54
+2024,Inpatient,Network 07,Plus,North,3,0,0,0,0,0,64249.49,3,59
+2024,Inpatient,Network 08,Core,Central,6,1,0,1,0,0,60016.48,5,83
+2024,Inpatient,Network 08,Core,Coastal,2,0,0,0,0,0,26974.91,2,57
+2024,Inpatient,Network 08,Core,North,1,0,0,0,0,0,18788.69,1,27
+2024,Inpatient,Network 08,Plus,Central,1,0,0,0,0,0,18628.16,1,15
+2024,Inpatient,Network 08,Plus,Coastal,3,1,1,0,0,0,31396.86,2,36
+2024,Inpatient,Network 08,Plus,North,5,1,0,1,0,0,61596.93,4,78
+2024,Inpatient,Network 09,Core,Central,4,0,0,0,0,0,51514.79,4,51
+2024,Inpatient,Network 09,Core,Coastal,3,0,0,0,0,0,32053.13,3,65
+2024,Inpatient,Network 09,Core,North,2,0,0,0,0,0,32198.36,2,39
+2024,Inpatient,Network 09,Plus,Central,9,0,0,0,0,0,145360.29,9,179
+2024,Inpatient,Network 09,Plus,Coastal,4,0,0,0,0,0,57781.42,4,66
+2024,Inpatient,Network 10,Core,Central,2,1,0,1,0,0,14921.74,1,26
+2024,Inpatient,Network 10,Core,Coastal,2,0,0,0,0,0,30728.37,2,36
+2024,Inpatient,Network 10,Core,North,2,0,0,0,0,0,23130.32,2,56
+2024,Inpatient,Network 10,Plus,Central,4,1,0,0,0,1,50098.31,3,108
+2024,Inpatient,Network 10,Plus,Coastal,4,0,0,0,0,0,67105.87,4,51
+2024,Inpatient,Network 10,Plus,North,3,0,0,0,0,0,60050.78,3,64
+2024,Inpatient,Network 11,Core,Central,5,0,0,0,0,0,70814.23,5,98
+2024,Inpatient,Network 11,Core,Coastal,2,0,0,0,0,0,31895.03,2,32
+2024,Inpatient,Network 11,Core,North,4,0,0,0,0,0,53881.7,4,104
+2024,Inpatient,Network 11,Plus,Central,4,1,1,0,0,0,57121.26,3,88
+2024,Inpatient,Network 11,Plus,Coastal,4,0,0,0,0,0,59384.35,4,47
+2024,Inpatient,Network 11,Plus,North,4,0,0,0,0,0,62460.14,4,46
+2024,Inpatient,Network 12,Core,Central,4,0,0,0,0,0,53699.25,4,61
+2024,Inpatient,Network 12,Core,Coastal,1,0,0,0,0,0,17388.25,1,34
+2024,Inpatient,Network 12,Core,North,6,0,0,0,0,0,86946.21,6,102
+2024,Inpatient,Network 12,Plus,Central,2,0,0,0,0,0,31875.98,2,27
+2024,Inpatient,Network 12,Plus,Coastal,4,1,1,0,0,0,47912.8,3,108
+2024,Inpatient,Network 12,Plus,North,6,0,0,0,0,0,102697.83,6,86
+2024,Primary care,Network 01,Core,Central,83,5,1,1,0,3,7332.27,78,1470
+2024,Primary care,Network 01,Core,Coastal,105,8,4,1,1,2,8941.52,97,1846
+2024,Primary care,Network 01,Core,North,97,6,1,1,2,2,7924.92,91,1732
+2024,Primary care,Network 01,Plus,Central,102,6,1,3,2,0,10086.95,96,1643
+2024,Primary care,Network 01,Plus,Coastal,114,5,2,0,0,3,11443.76,109,1923
+2024,Primary care,Network 01,Plus,North,95,4,2,0,0,2,9259.66,91,1758
+2024,Primary care,Network 02,Core,Central,96,2,0,0,1,1,8202.1,94,1672
+2024,Primary care,Network 02,Core,Coastal,99,6,3,0,3,0,8649.71,93,1767
+2024,Primary care,Network 02,Core,North,103,6,2,2,1,1,8776.76,97,1804
+2024,Primary care,Network 02,Plus,Central,109,5,0,1,3,1,11504.84,104,2040
+2024,Primary care,Network 02,Plus,Coastal,103,9,4,0,3,2,10479.09,94,1789
+2024,Primary care,Network 02,Plus,North,99,9,2,3,3,1,9450.71,90,1971
+2024,Primary care,Network 03,Core,Central,84,8,2,2,3,1,7431.6,76,1617
+2024,Primary care,Network 03,Core,Coastal,105,11,2,3,3,3,8812.97,94,1843
+2024,Primary care,Network 03,Core,North,86,5,1,1,3,0,7924.96,81,1484
+2024,Primary care,Network 03,Plus,Central,80,3,1,2,0,0,8344.66,77,1424
+2024,Primary care,Network 03,Plus,Coastal,97,8,1,5,1,1,9541.46,89,1857
+2024,Primary care,Network 03,Plus,North,90,3,0,1,1,1,9498.43,87,1619
+2024,Primary care,Network 04,Core,Central,100,5,3,0,1,1,9173.71,95,1719
+2024,Primary care,Network 04,Core,Coastal,85,4,0,0,0,4,7886.7,81,1538
+2024,Primary care,Network 04,Core,North,85,9,0,4,2,3,7317.05,76,1664
+2024,Primary care,Network 04,Plus,Central,93,3,0,3,0,0,10015.77,90,1580
+2024,Primary care,Network 04,Plus,Coastal,86,7,2,1,2,2,8721.27,79,1494
+2024,Primary care,Network 04,Plus,North,95,6,4,0,1,1,10013.97,89,1671
+2024,Primary care,Network 05,Core,Central,78,11,5,2,0,4,6378.51,67,1402
+2024,Primary care,Network 05,Core,Coastal,84,6,2,2,2,0,7562.16,78,1463
+2024,Primary care,Network 05,Core,North,88,6,3,1,1,1,7797.9,82,1669
+2024,Primary care,Network 05,Plus,Central,94,5,0,1,3,1,10163.96,89,1469
+2024,Primary care,Network 05,Plus,Coastal,97,9,2,2,3,2,9696.28,88,1874
+2024,Primary care,Network 05,Plus,North,97,6,1,2,1,2,10202.88,91,1655
+2024,Primary care,Network 06,Core,Central,97,11,3,5,2,1,8413.38,86,1708
+2024,Primary care,Network 06,Core,Coastal,97,8,2,3,3,0,8578.52,89,1768
+2024,Primary care,Network 06,Core,North,99,6,2,2,0,2,8948.82,93,1763
+2024,Primary care,Network 06,Plus,Central,97,3,1,2,0,0,10532.29,94,1707
+2024,Primary care,Network 06,Plus,Coastal,100,3,0,1,1,1,10715.47,97,1819
+2024,Primary care,Network 06,Plus,North,92,8,2,2,1,3,9444.55,84,1669
+2024,Primary care,Network 07,Core,Central,92,10,3,3,4,0,7878.07,82,1555
+2024,Primary care,Network 07,Core,Coastal,105,10,2,2,2,4,9348.96,95,1986
+2024,Primary care,Network 07,Core,North,97,10,6,1,1,2,8987.76,87,1903
+2024,Primary care,Network 07,Plus,Central,82,11,2,1,4,4,7750.47,71,1454
+2024,Primary care,Network 07,Plus,Coastal,106,11,2,3,1,5,10686.17,95,1805
+2024,Primary care,Network 07,Plus,North,102,7,1,4,0,2,10686.27,95,1905
+2024,Primary care,Network 08,Core,Central,107,3,1,0,1,1,10465.79,104,1952
+2024,Primary care,Network 08,Core,Coastal,94,7,0,2,2,3,8473.26,87,1926
+2024,Primary care,Network 08,Core,North,102,3,0,1,0,2,9701.4,99,1880
+2024,Primary care,Network 08,Plus,Central,75,5,0,3,1,1,7726.48,70,1380
+2024,Primary care,Network 08,Plus,Coastal,97,10,3,1,2,4,9909.24,87,1899
+2024,Primary care,Network 08,Plus,North,117,8,1,3,4,0,12531.81,109,2334
+2024,Primary care,Network 09,Core,Central,99,8,1,2,2,3,9423.4,91,1783
+2024,Primary care,Network 09,Core,Coastal,90,6,0,1,2,3,7729.64,84,1713
+2024,Primary care,Network 09,Core,North,103,9,3,2,3,1,9220.23,94,2077
+2024,Primary care,Network 09,Plus,Central,98,7,1,3,2,1,10450.75,91,1733
+2024,Primary care,Network 09,Plus,Coastal,92,8,3,0,2,3,9325.97,84,1853
+2024,Primary care,Network 09,Plus,North,102,5,2,1,1,1,10933.08,97,1801
+2024,Primary care,Network 10,Core,Central,76,4,0,1,0,3,7131.48,72,1355
+2024,Primary care,Network 10,Core,Coastal,101,9,2,2,0,5,9444.54,92,1883
+2024,Primary care,Network 10,Core,North,71,10,1,1,4,4,6014.3,61,1283
+2024,Primary care,Network 10,Plus,Central,110,7,1,4,1,1,11340.58,103,1702
+2024,Primary care,Network 10,Plus,Coastal,113,10,3,1,3,3,11941.62,103,2091
+2024,Primary care,Network 10,Plus,North,88,5,4,0,0,1,9824.97,83,1541
+2024,Primary care,Network 11,Core,Central,117,2,2,0,0,0,11899.47,115,2180
+2024,Primary care,Network 11,Core,Coastal,103,6,1,0,3,2,9772.94,97,2022
+2024,Primary care,Network 11,Core,North,114,7,2,2,2,1,10308.08,107,1909
+2024,Primary care,Network 11,Plus,Central,88,4,2,1,1,0,9552.46,84,1646
+2024,Primary care,Network 11,Plus,Coastal,100,6,1,5,0,0,10664.15,94,1834
+2024,Primary care,Network 11,Plus,North,102,7,2,2,1,2,10770.85,95,1914
+2024,Primary care,Network 12,Core,Central,93,3,2,0,1,0,9329.65,90,1702
+2024,Primary care,Network 12,Core,Coastal,104,9,2,3,2,2,9089.62,95,1813
+2024,Primary care,Network 12,Core,North,86,7,1,5,0,1,7649.71,79,1498
+2024,Primary care,Network 12,Plus,Central,95,5,1,1,1,2,10308.8,90,1779
+2024,Primary care,Network 12,Plus,Coastal,114,7,2,1,1,3,12440.1,107,2080
+2024,Primary care,Network 12,Plus,North,93,7,0,2,4,1,10312.29,86,1655
+2024,Specialist,Network 01,Core,Central,53,7,2,3,1,1,8939.45,46,974
+2024,Specialist,Network 01,Core,Coastal,54,4,1,0,1,2,9791.73,50,1003
+2024,Specialist,Network 01,Core,North,48,2,1,1,0,0,9261.92,46,739
+2024,Specialist,Network 01,Plus,Central,61,6,2,1,0,3,12065.99,55,1133
+2024,Specialist,Network 01,Plus,Coastal,40,5,1,1,2,1,8224.23,35,725
+2024,Specialist,Network 01,Plus,North,58,6,1,0,3,2,12318.69,52,952
+2024,Specialist,Network 02,Core,Central,68,3,1,1,1,0,13023.49,65,1219
+2024,Specialist,Network 02,Core,Coastal,63,2,1,0,1,0,12194.63,61,1120
+2024,Specialist,Network 02,Core,North,74,5,1,1,1,2,14208.31,69,1376
+2024,Specialist,Network 02,Plus,Central,70,10,2,5,1,2,13823.66,60,1446
+2024,Specialist,Network 02,Plus,Coastal,60,5,1,3,1,0,12873.72,55,961
+2024,Specialist,Network 02,Plus,North,53,3,0,0,1,2,11708.28,50,982
+2024,Specialist,Network 03,Core,Central,54,6,1,2,1,2,9419.15,48,1024
+2024,Specialist,Network 03,Core,Coastal,62,6,1,3,1,1,11040.31,56,1330
+2024,Specialist,Network 03,Core,North,57,6,0,1,4,1,10149.5,51,931
+2024,Specialist,Network 03,Plus,Central,52,4,1,1,2,0,11258.27,48,1019
+2024,Specialist,Network 03,Plus,Coastal,61,1,0,0,1,0,13393.8,60,1062
+2024,Specialist,Network 03,Plus,North,62,8,1,2,2,3,12265.78,54,1113
+2024,Specialist,Network 04,Core,Central,50,2,1,0,1,0,9900.14,48,827
+2024,Specialist,Network 04,Core,Coastal,61,5,0,2,1,2,11469.56,56,1199
+2024,Specialist,Network 04,Core,North,74,3,2,1,0,0,14690.85,71,1351
+2024,Specialist,Network 04,Plus,Central,65,2,0,1,0,1,14769.69,63,1134
+2024,Specialist,Network 04,Plus,Coastal,81,7,4,0,0,3,17928.21,74,1452
+2024,Specialist,Network 04,Plus,North,48,4,1,0,2,1,10497.73,44,760
+2024,Specialist,Network 05,Core,Central,61,3,1,1,1,0,11357.61,58,1153
+2024,Specialist,Network 05,Core,Coastal,61,7,0,0,5,2,11171.35,54,1078
+2024,Specialist,Network 05,Core,North,61,3,0,0,0,3,11987.04,58,1129
+2024,Specialist,Network 05,Plus,Central,58,5,2,1,0,2,12615.61,53,1060
+2024,Specialist,Network 05,Plus,Coastal,74,1,1,0,0,0,16521.32,73,1213
+2024,Specialist,Network 05,Plus,North,63,4,0,0,2,2,14243.21,59,1024
+2024,Specialist,Network 06,Core,Central,70,1,0,1,0,0,14128.05,69,1283
+2024,Specialist,Network 06,Core,Coastal,58,2,0,2,0,0,11680.96,56,1027
+2024,Specialist,Network 06,Core,North,66,4,0,1,1,2,12924.12,62,1093
+2024,Specialist,Network 06,Plus,Central,67,3,0,0,1,2,15531.31,64,1298
+2024,Specialist,Network 06,Plus,Coastal,65,7,1,3,1,2,13507.57,58,1245
+2024,Specialist,Network 06,Plus,North,50,1,1,0,0,0,11379.3,49,957
+2024,Specialist,Network 07,Core,Central,63,7,1,2,3,1,11709.77,56,1060
+2024,Specialist,Network 07,Core,Coastal,43,5,0,1,3,1,8094.7,38,875
+2024,Specialist,Network 07,Core,North,65,7,2,3,2,0,12214.6,58,1306
+2024,Specialist,Network 07,Plus,Central,51,3,0,0,1,2,10895.32,48,927
+2024,Specialist,Network 07,Plus,Coastal,57,1,0,0,1,0,12730.56,56,1154
+2024,Specialist,Network 07,Plus,North,67,3,0,0,2,1,15467.86,64,1138
+2024,Specialist,Network 08,Core,Central,59,2,1,0,1,0,12292.29,57,1111
+2024,Specialist,Network 08,Core,Coastal,69,4,1,1,0,2,13490.14,65,1117
+2024,Specialist,Network 08,Core,North,52,4,1,0,1,2,10184.58,48,820
+2024,Specialist,Network 08,Plus,Central,45,2,0,1,1,0,10607.28,43,665
+2024,Specialist,Network 08,Plus,Coastal,54,1,0,0,1,0,13280.72,53,897
+2024,Specialist,Network 08,Plus,North,58,3,0,1,2,0,13962.56,55,958
+2024,Specialist,Network 09,Core,Central,56,1,0,1,0,0,11681.33,55,1007
+2024,Specialist,Network 09,Core,Coastal,63,5,1,3,1,0,12135.83,58,1271
+2024,Specialist,Network 09,Core,North,64,3,0,1,1,1,12074.34,61,1108
+2024,Specialist,Network 09,Plus,Central,60,11,5,3,2,1,11680.66,49,1074
+2024,Specialist,Network 09,Plus,Coastal,65,2,0,0,1,1,15287.17,63,1159
+2024,Specialist,Network 09,Plus,North,61,3,0,2,1,0,13713.92,58,1091
+2024,Specialist,Network 10,Core,Central,46,2,0,1,0,1,8523.71,44,878
+2024,Specialist,Network 10,Core,Coastal,69,3,0,0,3,0,14029.69,66,1343
+2024,Specialist,Network 10,Core,North,67,5,2,1,2,0,13336.98,62,1169
+2024,Specialist,Network 10,Plus,Central,50,3,1,0,1,1,11095.55,47,949
+2024,Specialist,Network 10,Plus,Coastal,44,3,0,0,3,0,9941.22,41,828
+2024,Specialist,Network 10,Plus,North,58,6,2,0,2,2,12739.16,52,1243
+2024,Specialist,Network 11,Core,Central,68,7,4,0,2,1,13154.17,61,1286
+2024,Specialist,Network 11,Core,Coastal,64,6,2,1,2,1,12256.2,58,1034
+2024,Specialist,Network 11,Core,North,54,6,3,2,1,0,10247.38,48,906
+2024,Specialist,Network 11,Plus,Central,63,2,0,0,2,0,14605.38,61,1043
+2024,Specialist,Network 11,Plus,Coastal,71,3,0,1,0,2,18009.88,68,1216
+2024,Specialist,Network 11,Plus,North,70,3,2,0,1,0,16588.85,67,1272
+2024,Specialist,Network 12,Core,Central,57,3,2,1,0,0,11449.26,54,974
+2024,Specialist,Network 12,Core,Coastal,48,0,0,0,0,0,10909.83,48,912
+2024,Specialist,Network 12,Core,North,61,4,0,2,1,1,12021.39,57,1041
+2024,Specialist,Network 12,Plus,Central,55,6,1,1,2,2,12042.37,49,1043
+2024,Specialist,Network 12,Plus,Coastal,40,6,2,0,2,2,8713.2,34,743
+2024,Specialist,Network 12,Plus,North,62,6,2,1,1,2,13723.64,56,1053
+2025,Emergency,Network 01,Core,Central,15,2,0,1,1,0,14700.7,13,207
+2025,Emergency,Network 01,Core,Coastal,12,1,1,0,0,0,12903.47,11,161
+2025,Emergency,Network 01,Core,North,14,0,0,0,0,0,16156.66,14,276
+2025,Emergency,Network 01,Plus,Central,13,0,0,0,0,0,15681.6,13,236
+2025,Emergency,Network 01,Plus,Coastal,13,3,0,1,0,2,14386.86,10,271
+2025,Emergency,Network 01,Plus,North,21,1,1,0,0,0,26171.4,20,419
+2025,Emergency,Network 02,Core,Central,11,0,0,0,0,0,11280.94,11,147
+2025,Emergency,Network 02,Core,Coastal,15,0,0,0,0,0,17517.47,15,261
+2025,Emergency,Network 02,Core,North,18,1,0,0,1,0,18927.32,17,373
+2025,Emergency,Network 02,Plus,Central,7,0,0,0,0,0,9518.31,7,122
+2025,Emergency,Network 02,Plus,Coastal,15,0,0,0,0,0,19202.7,15,237
+2025,Emergency,Network 02,Plus,North,23,1,1,0,0,0,28174.53,22,418
+2025,Emergency,Network 03,Core,Central,18,3,3,0,0,0,16949.83,15,303
+2025,Emergency,Network 03,Core,Coastal,15,0,0,0,0,0,18260.35,15,277
+2025,Emergency,Network 03,Core,North,23,3,1,0,1,1,22857.46,20,429
+2025,Emergency,Network 03,Plus,Central,14,1,0,1,0,0,17960.75,13,216
+2025,Emergency,Network 03,Plus,Coastal,13,1,0,1,0,0,14583.28,12,171
+2025,Emergency,Network 03,Plus,North,15,2,1,0,0,1,16577.05,13,253
+2025,Emergency,Network 04,Core,Central,8,0,0,0,0,0,10939.83,8,128
+2025,Emergency,Network 04,Core,Coastal,14,0,0,0,0,0,14496.58,14,263
+2025,Emergency,Network 04,Core,North,25,2,1,0,0,1,29998.51,23,461
+2025,Emergency,Network 04,Plus,Central,13,1,0,1,0,0,15097.94,12,240
+2025,Emergency,Network 04,Plus,Coastal,10,0,0,0,0,0,10911.86,10,144
+2025,Emergency,Network 04,Plus,North,15,0,0,0,0,0,19832.97,15,293
+2025,Emergency,Network 05,Core,Central,13,1,0,0,1,0,12654.48,12,268
+2025,Emergency,Network 05,Core,Coastal,7,1,1,0,0,0,5614.93,6,162
+2025,Emergency,Network 05,Core,North,15,3,1,1,0,1,14009.69,12,196
+2025,Emergency,Network 05,Plus,Central,11,1,0,0,0,1,12034.28,10,130
+2025,Emergency,Network 05,Plus,Coastal,13,0,0,0,0,0,18246.41,13,169
+2025,Emergency,Network 05,Plus,North,26,1,1,0,0,0,31365.76,25,477
+2025,Emergency,Network 06,Core,Central,9,2,0,1,1,0,8205.95,7,175
+2025,Emergency,Network 06,Core,Coastal,13,2,1,0,0,1,12774.56,11,233
+2025,Emergency,Network 06,Core,North,25,2,1,0,0,1,26848.82,23,354
+2025,Emergency,Network 06,Plus,Central,9,0,0,0,0,0,12095.17,9,161
+2025,Emergency,Network 06,Plus,Coastal,16,2,0,1,1,0,17075.22,14,336
+2025,Emergency,Network 06,Plus,North,22,1,0,0,0,1,29871.91,21,445
+2025,Emergency,Network 07,Core,Central,12,0,0,0,0,0,13815.65,12,211
+2025,Emergency,Network 07,Core,Coastal,14,3,0,1,2,0,12645.32,11,245
+2025,Emergency,Network 07,Core,North,25,2,0,2,0,0,27181.14,23,412
+2025,Emergency,Network 07,Plus,Central,15,1,1,0,0,0,17477.14,14,313
+2025,Emergency,Network 07,Plus,Coastal,14,1,0,0,0,1,18092.25,13,282
+2025,Emergency,Network 07,Plus,North,22,2,2,0,0,0,28205.48,20,446
+2025,Emergency,Network 08,Core,Central,16,1,0,0,1,0,16800.64,15,329
+2025,Emergency,Network 08,Core,Coastal,13,1,0,0,0,1,15223.34,12,264
+2025,Emergency,Network 08,Core,North,15,2,0,0,1,1,14420.42,13,339
+2025,Emergency,Network 08,Plus,Central,13,0,0,0,0,0,17556.15,13,263
+2025,Emergency,Network 08,Plus,Coastal,18,0,0,0,0,0,23827.4,18,323
+2025,Emergency,Network 08,Plus,North,20,1,0,1,0,0,27584.46,19,306
+2025,Emergency,Network 09,Core,Central,5,2,0,0,2,0,3929.64,3,84
+2025,Emergency,Network 09,Core,Coastal,14,1,0,0,1,0,14343.92,13,222
+2025,Emergency,Network 09,Core,North,22,1,0,0,1,0,26317.63,21,426
+2025,Emergency,Network 09,Plus,Central,10,0,0,0,0,0,14214.5,10,193
+2025,Emergency,Network 09,Plus,Coastal,18,2,0,1,0,1,19797.63,16,304
+2025,Emergency,Network 09,Plus,North,28,0,0,0,0,0,40253.67,28,529
+2025,Emergency,Network 10,Core,Central,14,1,0,0,0,1,14582.6,13,289
+2025,Emergency,Network 10,Core,Coastal,12,1,0,0,0,1,14401.7,11,224
+2025,Emergency,Network 10,Core,North,30,3,0,2,1,0,32366.09,27,595
+2025,Emergency,Network 10,Plus,Central,11,1,1,0,0,0,13512.39,10,234
+2025,Emergency,Network 10,Plus,Coastal,8,1,0,0,0,1,9697.93,7,122
+2025,Emergency,Network 10,Plus,North,21,1,0,1,0,0,29499.86,20,343
+2025,Emergency,Network 11,Core,Central,20,0,0,0,0,0,22581.24,20,384
+2025,Emergency,Network 11,Core,Coastal,10,1,0,1,0,0,12330.15,9,166
+2025,Emergency,Network 11,Core,North,19,3,1,0,0,2,18903.34,16,372
+2025,Emergency,Network 11,Plus,Central,17,2,0,2,0,0,20071.62,15,305
+2025,Emergency,Network 11,Plus,Coastal,15,0,0,0,0,0,22089.09,15,213
+2025,Emergency,Network 11,Plus,North,26,2,2,0,0,0,37442.07,24,565
+2025,Emergency,Network 12,Core,Central,11,1,0,0,0,1,13453.06,10,177
+2025,Emergency,Network 12,Core,Coastal,10,0,0,0,0,0,11275.08,10,203
+2025,Emergency,Network 12,Core,North,27,3,2,0,1,0,26609.77,24,510
+2025,Emergency,Network 12,Plus,Central,8,1,0,0,1,0,10663.21,7,179
+2025,Emergency,Network 12,Plus,Coastal,12,0,0,0,0,0,17997.48,12,266
+2025,Emergency,Network 12,Plus,North,22,1,0,1,0,0,29987.04,21,328
+2025,Imaging,Network 01,Core,Central,22,3,3,0,0,0,10084.79,19,489
+2025,Imaging,Network 01,Core,Coastal,16,1,1,0,0,0,8035.84,15,276
+2025,Imaging,Network 01,Core,North,17,2,2,0,0,0,8322.98,15,347
+2025,Imaging,Network 01,Plus,Central,18,5,5,0,0,0,7173.54,13,326
+2025,Imaging,Network 01,Plus,Coastal,22,7,4,0,1,2,8719.76,15,379
+2025,Imaging,Network 01,Plus,North,20,4,4,0,0,0,10371.75,16,496
+2025,Imaging,Network 02,Core,Central,20,2,2,0,0,0,9783.65,18,392
+2025,Imaging,Network 02,Core,Coastal,20,5,2,0,0,3,7663.77,15,371
+2025,Imaging,Network 02,Core,North,30,6,6,0,0,0,13186.48,24,587
+2025,Imaging,Network 02,Plus,Central,25,4,4,0,0,0,11438.01,21,467
+2025,Imaging,Network 02,Plus,Coastal,38,10,8,0,0,2,16363.61,28,631
+2025,Imaging,Network 02,Plus,North,26,4,3,1,0,0,13074.16,22,557
+2025,Imaging,Network 03,Core,Central,16,4,4,0,0,0,6880.45,12,329
+2025,Imaging,Network 03,Core,Coastal,27,1,0,1,0,0,14862.49,26,437
+2025,Imaging,Network 03,Core,North,20,2,1,0,1,0,9116.77,18,443
+2025,Imaging,Network 03,Plus,Central,24,7,5,1,0,1,11286.69,17,413
+2025,Imaging,Network 03,Plus,Coastal,21,3,3,0,0,0,10519.69,18,435
+2025,Imaging,Network 03,Plus,North,12,2,0,0,1,1,6322.02,10,165
+2025,Imaging,Network 04,Core,Central,25,4,3,0,1,0,10825.29,21,400
+2025,Imaging,Network 04,Core,Coastal,27,4,2,1,0,1,11349.52,23,443
+2025,Imaging,Network 04,Core,North,30,4,4,0,0,0,13839.04,26,601
+2025,Imaging,Network 04,Plus,Central,18,4,4,0,0,0,9059.2,14,299
+2025,Imaging,Network 04,Plus,Coastal,28,7,5,1,0,1,12220.8,21,463
+2025,Imaging,Network 04,Plus,North,29,7,5,0,2,0,14234.53,22,445
+2025,Imaging,Network 05,Core,Central,19,1,1,0,0,0,10873.74,18,331
+2025,Imaging,Network 05,Core,Coastal,19,4,3,0,1,0,7923.58,15,320
+2025,Imaging,Network 05,Core,North,29,4,2,1,0,1,14838.55,25,467
+2025,Imaging,Network 05,Plus,Central,20,3,1,0,2,0,10028.09,17,412
+2025,Imaging,Network 05,Plus,Coastal,18,6,4,1,0,1,7877.49,12,346
+2025,Imaging,Network 05,Plus,North,23,6,4,1,1,0,10867.13,17,463
+2025,Imaging,Network 06,Core,Central,22,4,2,0,0,2,10525.96,18,438
+2025,Imaging,Network 06,Core,Coastal,22,5,5,0,0,0,8889.1,17,440
+2025,Imaging,Network 06,Core,North,18,3,3,0,0,0,7127.61,15,314
+2025,Imaging,Network 06,Plus,Central,30,6,6,0,0,0,14851.03,24,566
+2025,Imaging,Network 06,Plus,Coastal,16,2,2,0,0,0,8623.3,14,321
+2025,Imaging,Network 06,Plus,North,22,2,2,0,0,0,12917.57,20,340
+2025,Imaging,Network 07,Core,Central,25,4,3,0,0,1,11144.09,21,457
+2025,Imaging,Network 07,Core,Coastal,20,4,2,1,0,1,8920.21,16,320
+2025,Imaging,Network 07,Core,North,24,4,1,1,1,1,11317.66,20,379
+2025,Imaging,Network 07,Plus,Central,21,2,1,0,1,0,11198.07,19,485
+2025,Imaging,Network 07,Plus,Coastal,16,1,1,0,0,0,10116.63,15,296
+2025,Imaging,Network 07,Plus,North,18,2,2,0,0,0,9837.68,16,223
+2025,Imaging,Network 08,Core,Central,17,5,5,0,0,0,7389.19,12,331
+2025,Imaging,Network 08,Core,Coastal,18,3,2,0,1,0,8672.88,15,377
+2025,Imaging,Network 08,Core,North,21,2,0,0,1,1,10827.14,19,457
+2025,Imaging,Network 08,Plus,Central,23,4,2,2,0,0,11926.08,19,409
+2025,Imaging,Network 08,Plus,Coastal,21,3,2,0,0,1,12382.09,18,290
+2025,Imaging,Network 08,Plus,North,27,5,3,2,0,0,14134.15,22,483
+2025,Imaging,Network 09,Core,Central,15,2,2,0,0,0,7597.01,13,262
+2025,Imaging,Network 09,Core,Coastal,23,4,3,1,0,0,10704.5,19,319
+2025,Imaging,Network 09,Core,North,23,8,7,0,0,1,8079.33,15,460
+2025,Imaging,Network 09,Plus,Central,19,3,2,0,0,1,9778.84,16,350
+2025,Imaging,Network 09,Plus,Coastal,31,6,5,0,1,0,15413.04,25,569
+2025,Imaging,Network 09,Plus,North,18,2,2,0,0,0,10600.01,16,257
+2025,Imaging,Network 10,Core,Central,20,1,0,0,0,1,10507.5,19,377
+2025,Imaging,Network 10,Core,Coastal,16,2,2,0,0,0,8045.5,14,296
+2025,Imaging,Network 10,Core,North,33,7,5,1,1,0,14424.17,26,577
+2025,Imaging,Network 10,Plus,Central,19,5,4,0,1,0,10134.16,14,308
+2025,Imaging,Network 10,Plus,Coastal,21,3,2,0,1,0,11357.71,18,353
+2025,Imaging,Network 10,Plus,North,25,6,4,2,0,0,12567.93,19,494
+2025,Imaging,Network 11,Core,Central,28,6,5,1,0,0,13188.08,22,510
+2025,Imaging,Network 11,Core,Coastal,16,5,5,0,0,0,6467.02,11,282
+2025,Imaging,Network 11,Core,North,17,4,3,1,0,0,6935.37,13,359
+2025,Imaging,Network 11,Plus,Central,25,7,4,0,2,1,12625.88,18,503
+2025,Imaging,Network 11,Plus,Coastal,22,6,5,0,1,0,11139.59,16,392
+2025,Imaging,Network 11,Plus,North,25,5,4,0,1,0,12286.64,20,514
+2025,Imaging,Network 12,Core,Central,21,7,7,0,0,0,7991.95,14,398
+2025,Imaging,Network 12,Core,Coastal,28,8,6,0,1,1,11005.63,20,549
+2025,Imaging,Network 12,Core,North,27,6,5,1,0,0,11918.41,21,531
+2025,Imaging,Network 12,Plus,Central,38,7,6,0,1,0,20407.9,31,670
+2025,Imaging,Network 12,Plus,Coastal,18,6,4,2,0,0,7952.91,12,333
+2025,Imaging,Network 12,Plus,North,23,7,6,0,0,1,9927.17,16,370
+2025,Inpatient,Network 01,Core,Central,3,1,0,1,0,0,19654.42,2,76
+2025,Inpatient,Network 01,Core,Coastal,4,0,0,0,0,0,54245.86,4,123
+2025,Inpatient,Network 01,Core,North,6,0,0,0,0,0,89684.63,6,102
+2025,Inpatient,Network 01,Plus,Central,5,1,0,0,1,0,57667.48,4,129
+2025,Inpatient,Network 01,Plus,Coastal,4,0,0,0,0,0,71597.56,4,64
+2025,Inpatient,Network 01,Plus,North,5,0,0,0,0,0,82843.64,5,85
+2025,Inpatient,Network 02,Core,Central,6,0,0,0,0,0,85594.4,6,94
+2025,Inpatient,Network 02,Core,Coastal,6,1,0,0,1,0,68583.25,5,140
+2025,Inpatient,Network 02,Core,North,4,0,0,0,0,0,56680.78,4,99
+2025,Inpatient,Network 02,Plus,Central,7,0,0,0,0,0,112503.92,7,155
+2025,Inpatient,Network 02,Plus,Coastal,4,0,0,0,0,0,62721.02,4,84
+2025,Inpatient,Network 02,Plus,North,2,0,0,0,0,0,33211.15,2,5
+2025,Inpatient,Network 03,Core,Central,8,1,1,0,0,0,108492.04,7,107
+2025,Inpatient,Network 03,Core,Coastal,3,0,0,0,0,0,45094.48,3,58
+2025,Inpatient,Network 03,Core,North,4,0,0,0,0,0,67146.57,4,91
+2025,Inpatient,Network 03,Plus,Central,1,0,0,0,0,0,15366.93,1,3
+2025,Inpatient,Network 03,Plus,Coastal,8,0,0,0,0,0,131226.48,8,106
+2025,Inpatient,Network 03,Plus,North,3,1,0,0,1,0,37040.73,2,37
+2025,Inpatient,Network 04,Core,Central,5,0,0,0,0,0,71355.3,5,83
+2025,Inpatient,Network 04,Core,Coastal,1,0,0,0,0,0,9383.49,1,6
+2025,Inpatient,Network 04,Core,North,7,1,1,0,0,0,107667.69,6,125
+2025,Inpatient,Network 04,Plus,Central,10,2,0,0,0,2,141487.5,8,196
+2025,Inpatient,Network 04,Plus,Coastal,4,0,0,0,0,0,78750.04,4,73
+2025,Inpatient,Network 04,Plus,North,2,1,0,0,1,0,20161.08,1,33
+2025,Inpatient,Network 05,Core,Central,3,0,0,0,0,0,46349.3,3,45
+2025,Inpatient,Network 05,Core,Coastal,6,1,0,0,1,0,65605.07,5,160
+2025,Inpatient,Network 05,Core,North,1,0,0,0,0,0,14255.27,1,6
+2025,Inpatient,Network 05,Plus,Central,1,0,0,0,0,0,14681.44,1,29
+2025,Inpatient,Network 05,Plus,Coastal,4,0,0,0,0,0,61615.35,4,78
+2025,Inpatient,Network 05,Plus,North,3,0,0,0,0,0,51792.59,3,51
+2025,Inpatient,Network 06,Core,Coastal,1,0,0,0,0,0,13502.11,1,28
+2025,Inpatient,Network 06,Core,North,1,0,0,0,0,0,10493.31,1,5
+2025,Inpatient,Network 06,Plus,Central,4,0,0,0,0,0,74806.63,4,65
+2025,Inpatient,Network 06,Plus,Coastal,3,0,0,0,0,0,60599.99,3,71
+2025,Inpatient,Network 06,Plus,North,3,0,0,0,0,0,57699.0,3,36
+2025,Inpatient,Network 07,Core,Central,5,0,0,0,0,0,68385.84,5,105
+2025,Inpatient,Network 07,Core,Coastal,5,0,0,0,0,0,70066.87,5,58
+2025,Inpatient,Network 07,Core,North,2,0,0,0,0,0,35486.39,2,60
+2025,Inpatient,Network 07,Plus,Central,4,1,0,0,0,1,54114.27,3,70
+2025,Inpatient,Network 07,Plus,Coastal,4,0,0,0,0,0,66042.32,4,101
+2025,Inpatient,Network 07,Plus,North,5,0,0,0,0,0,80312.31,5,82
+2025,Inpatient,Network 08,Core,Central,3,0,0,0,0,0,41214.26,3,35
+2025,Inpatient,Network 08,Core,Coastal,1,0,0,0,0,0,15131.21,1,9
+2025,Inpatient,Network 08,Core,North,4,0,0,0,0,0,70345.87,4,53
+2025,Inpatient,Network 08,Plus,Central,4,0,0,0,0,0,73467.69,4,33
+2025,Inpatient,Network 08,Plus,Coastal,6,1,0,1,0,0,87313.67,5,104
+2025,Inpatient,Network 08,Plus,North,3,0,0,0,0,0,50851.8,3,65
+2025,Inpatient,Network 09,Core,Central,5,1,1,0,0,0,64610.13,4,64
+2025,Inpatient,Network 09,Core,Coastal,4,1,0,0,1,0,45321.85,3,74
+2025,Inpatient,Network 09,Core,North,2,0,0,0,0,0,31493.03,2,41
+2025,Inpatient,Network 09,Plus,Central,2,0,0,0,0,0,39439.27,2,37
+2025,Inpatient,Network 09,Plus,Coastal,4,0,0,0,0,0,59844.45,4,76
+2025,Inpatient,Network 09,Plus,North,4,0,0,0,0,0,77942.36,4,56
+2025,Inpatient,Network 10,Core,Central,5,0,0,0,0,0,94993.85,5,79
+2025,Inpatient,Network 10,Core,Coastal,6,1,0,1,0,0,94629.82,5,80
+2025,Inpatient,Network 10,Core,North,2,0,0,0,0,0,35737.17,2,40
+2025,Inpatient,Network 10,Plus,Central,1,0,0,0,0,0,20431.44,1,8
+2025,Inpatient,Network 10,Plus,Coastal,3,0,0,0,0,0,59650.69,3,39
+2025,Inpatient,Network 10,Plus,North,3,0,0,0,0,0,60504.5,3,24
+2025,Inpatient,Network 11,Core,Central,5,0,0,0,0,0,82371.07,5,140
+2025,Inpatient,Network 11,Core,Coastal,4,1,0,1,0,0,60555.44,3,67
+2025,Inpatient,Network 11,Core,North,5,1,0,1,0,0,58013.01,4,107
+2025,Inpatient,Network 11,Plus,Central,4,0,0,0,0,0,90214.22,4,46
+2025,Inpatient,Network 11,Plus,Coastal,5,0,0,0,0,0,105757.51,5,73
+2025,Inpatient,Network 11,Plus,North,2,1,0,1,0,0,22809.99,1,35
+2025,Inpatient,Network 12,Core,Central,3,0,0,0,0,0,54678.61,3,36
+2025,Inpatient,Network 12,Core,Coastal,2,0,0,0,0,0,33213.5,2,33
+2025,Inpatient,Network 12,Core,North,5,0,0,0,0,0,75549.04,5,81
+2025,Inpatient,Network 12,Plus,Central,6,1,1,0,0,0,100412.52,5,76
+2025,Inpatient,Network 12,Plus,Coastal,4,0,0,0,0,0,85866.31,4,74
+2025,Inpatient,Network 12,Plus,North,5,0,0,0,0,0,104264.97,5,83
+2025,Primary care,Network 01,Core,Central,109,6,3,1,1,1,9625.04,103,2100
+2025,Primary care,Network 01,Core,Coastal,102,5,1,1,0,3,9255.45,97,1787
+2025,Primary care,Network 01,Core,North,115,6,0,2,1,3,10573.18,109,1919
+2025,Primary care,Network 01,Plus,Central,81,4,0,1,2,1,7985.65,77,1591
+2025,Primary care,Network 01,Plus,Coastal,110,5,1,3,0,1,11745.28,105,2113
+2025,Primary care,Network 01,Plus,North,127,9,3,1,3,2,13115.5,118,2168
+2025,Primary care,Network 02,Core,Central,97,8,2,1,3,2,8633.32,89,1487
+2025,Primary care,Network 02,Core,Coastal,102,5,1,0,3,1,9112.49,97,1866
+2025,Primary care,Network 02,Core,North,94,9,1,2,2,4,7948.96,85,1696
+2025,Primary care,Network 02,Plus,Central,112,5,2,0,3,0,12292.12,107,1892
+2025,Primary care,Network 02,Plus,Coastal,109,10,4,3,1,2,10951.45,99,2090
+2025,Primary care,Network 02,Plus,North,109,9,4,1,2,2,10978.39,100,1993
+2025,Primary care,Network 03,Core,Central,120,13,4,2,3,4,10567.09,107,2231
+2025,Primary care,Network 03,Core,Coastal,97,10,1,3,5,1,8569.33,87,1705
+2025,Primary care,Network 03,Core,North,100,6,3,1,0,2,9396.23,94,1793
+2025,Primary care,Network 03,Plus,Central,116,6,5,1,0,0,12699.36,110,2046
+2025,Primary care,Network 03,Plus,Coastal,129,5,0,2,2,1,13477.46,124,2192
+2025,Primary care,Network 03,Plus,North,98,8,3,1,2,2,10141.91,90,1840
+2025,Primary care,Network 04,Core,Central,110,6,3,1,1,1,9768.62,104,1986
+2025,Primary care,Network 04,Core,Coastal,125,12,1,5,3,3,10808.86,113,2253
+2025,Primary care,Network 04,Core,North,90,8,2,4,0,2,7958.72,82,1755
+2025,Primary care,Network 04,Plus,Central,104,6,2,2,1,1,10938.15,98,1926
+2025,Primary care,Network 04,Plus,Coastal,127,12,2,4,1,5,13131.35,115,2238
+2025,Primary care,Network 04,Plus,North,107,3,0,2,1,0,11545.96,104,1846
+2025,Primary care,Network 05,Core,Central,113,7,2,1,2,2,10808.84,106,1853
+2025,Primary care,Network 05,Core,Coastal,117,4,0,1,2,1,11010.74,113,1999
+2025,Primary care,Network 05,Core,North,105,9,0,3,4,2,9633.59,96,1856
+2025,Primary care,Network 05,Plus,Central,119,5,1,4,0,0,12794.94,114,2028
+2025,Primary care,Network 05,Plus,Coastal,134,12,2,1,3,6,14329.67,122,2313
+2025,Primary care,Network 05,Plus,North,103,6,2,1,1,2,11480.67,97,1768
+2025,Primary care,Network 06,Core,Central,114,8,1,2,4,1,10470.54,106,2045
+2025,Primary care,Network 06,Core,Coastal,113,11,2,4,5,0,9991.15,102,1839
+2025,Primary care,Network 06,Core,North,105,6,2,2,1,1,9615.31,99,1801
+2025,Primary care,Network 06,Plus,Central,101,4,1,0,1,2,11361.47,97,1987
+2025,Primary care,Network 06,Plus,Coastal,119,10,6,1,3,0,12646.75,109,2240
+2025,Primary care,Network 06,Plus,North,113,8,1,3,1,3,12466.98,105,2076
+2025,Primary care,Network 07,Core,Central,115,5,1,3,0,1,11543.62,110,2076
+2025,Primary care,Network 07,Core,Coastal,120,10,3,4,1,2,10914.64,110,2248
+2025,Primary care,Network 07,Core,North,109,8,1,1,5,1,10305.13,101,2131
+2025,Primary care,Network 07,Plus,Central,110,6,0,2,2,2,12408.31,104,1761
+2025,Primary care,Network 07,Plus,Coastal,103,8,3,2,1,2,10981.01,95,1883
+2025,Primary care,Network 07,Plus,North,105,11,3,3,2,3,10602.22,94,2044
+2025,Primary care,Network 08,Core,Central,104,11,2,4,2,3,9401.5,93,1912
+2025,Primary care,Network 08,Core,Coastal,114,7,1,5,0,1,10787.38,107,1986
+2025,Primary care,Network 08,Core,North,101,15,4,5,3,3,8426.06,86,1838
+2025,Primary care,Network 08,Plus,Central,115,7,2,3,0,2,12627.65,108,2023
+2025,Primary care,Network 08,Plus,Coastal,103,9,0,4,2,3,11313.89,94,2006
+2025,Primary care,Network 08,Plus,North,109,6,0,2,2,2,12105.46,103,1849
+2025,Primary care,Network 09,Core,Central,102,6,1,1,3,1,9768.39,96,1943
+2025,Primary care,Network 09,Core,Coastal,106,3,0,1,1,1,10731.47,103,1969
+2025,Primary care,Network 09,Core,North,100,4,1,0,0,3,9622.34,96,2020
+2025,Primary care,Network 09,Plus,Central,132,10,2,7,1,0,14151.02,122,2325
+2025,Primary care,Network 09,Plus,Coastal,125,10,4,4,1,1,13475.42,115,2154
+2025,Primary care,Network 09,Plus,North,102,7,1,1,3,2,11418.3,95,1922
+2025,Primary care,Network 10,Core,Central,110,9,1,3,3,2,10176.4,101,1901
+2025,Primary care,Network 10,Core,Coastal,119,10,2,3,1,4,10954.77,109,1989
+2025,Primary care,Network 10,Core,North,111,9,2,2,2,3,10062.48,102,2023
+2025,Primary care,Network 10,Plus,Central,123,5,0,1,2,2,14145.38,118,2132
+2025,Primary care,Network 10,Plus,Coastal,115,3,0,0,0,3,13266.7,112,2058
+2025,Primary care,Network 10,Plus,North,109,6,0,0,4,2,12317.08,103,1855
+2025,Primary care,Network 11,Core,Central,100,9,3,3,1,2,9146.8,91,1895
+2025,Primary care,Network 11,Core,Coastal,97,2,1,0,0,1,9746.85,95,1790
+2025,Primary care,Network 11,Core,North,101,11,5,2,1,3,8991.15,90,1764
+2025,Primary care,Network 11,Plus,Central,103,8,3,2,0,3,11439.71,95,1971
+2025,Primary care,Network 11,Plus,Coastal,117,9,3,2,1,3,12854.9,108,2088
+2025,Primary care,Network 11,Plus,North,127,7,2,1,2,2,14160.32,120,2264
+2025,Primary care,Network 12,Core,Central,110,7,2,0,4,1,10519.91,103,1951
+2025,Primary care,Network 12,Core,Coastal,107,7,1,0,4,2,10263.89,100,1871
+2025,Primary care,Network 12,Core,North,116,5,1,1,2,1,11493.4,111,2169
+2025,Primary care,Network 12,Plus,Central,94,5,1,0,3,1,10970.19,89,1717
+2025,Primary care,Network 12,Plus,Coastal,129,9,0,3,4,2,15531.3,120,2279
+2025,Primary care,Network 12,Plus,North,97,4,2,0,0,2,11622.11,93,1895
+2025,Specialist,Network 01,Core,Central,67,2,1,0,0,1,13734.0,65,1217
+2025,Specialist,Network 01,Core,Coastal,67,5,2,0,1,2,13255.26,62,1291
+2025,Specialist,Network 01,Core,North,60,4,0,0,2,2,12238.66,56,1077
+2025,Specialist,Network 01,Plus,Central,71,5,1,3,1,0,15714.3,66,1178
+2025,Specialist,Network 01,Plus,Coastal,74,5,2,0,1,2,16145.7,69,1203
+2025,Specialist,Network 01,Plus,North,79,4,1,0,0,3,17406.37,75,1368
+2025,Specialist,Network 02,Core,Central,60,4,3,0,0,1,11921.29,56,1243
+2025,Specialist,Network 02,Core,Coastal,61,5,0,1,1,3,12301.28,56,1045
+2025,Specialist,Network 02,Core,North,70,5,1,0,2,2,14230.64,65,1327
+2025,Specialist,Network 02,Plus,Central,67,5,0,4,1,0,14816.31,62,1267
+2025,Specialist,Network 02,Plus,Coastal,55,7,2,0,3,2,11837.96,48,982
+2025,Specialist,Network 02,Plus,North,56,4,1,1,2,0,12686.53,52,1057
+2025,Specialist,Network 03,Core,Central,74,6,2,1,1,2,14384.42,68,1338
+2025,Specialist,Network 03,Core,Coastal,71,5,0,4,1,0,13883.37,66,1278
+2025,Specialist,Network 03,Core,North,74,5,2,2,1,0,14074.02,69,1196
+2025,Specialist,Network 03,Plus,Central,70,4,0,1,2,1,16068.13,66,1278
+2025,Specialist,Network 03,Plus,Coastal,56,5,2,0,2,1,13139.44,51,975
+2025,Specialist,Network 03,Plus,North,54,5,1,2,1,1,12099.27,49,1022
+2025,Specialist,Network 04,Core,Central,63,0,0,0,0,0,13095.23,63,1155
+2025,Specialist,Network 04,Core,Coastal,66,5,0,2,1,2,12742.2,61,1240
+2025,Specialist,Network 04,Core,North,74,2,1,0,1,0,15122.96,72,1286
+2025,Specialist,Network 04,Plus,Central,62,2,1,0,0,1,14864.49,60,1105
+2025,Specialist,Network 04,Plus,Coastal,71,9,5,3,0,1,15080.17,62,1178
+2025,Specialist,Network 04,Plus,North,77,7,2,2,0,3,17439.82,70,1327
+2025,Specialist,Network 05,Core,Central,61,6,2,1,2,1,11732.66,55,1161
+2025,Specialist,Network 05,Core,Coastal,64,3,2,0,0,1,13136.9,61,1197
+2025,Specialist,Network 05,Core,North,63,6,0,3,2,1,11976.05,57,1146
+2025,Specialist,Network 05,Plus,Central,67,7,1,4,2,0,14782.6,60,1085
+2025,Specialist,Network 05,Plus,Coastal,74,4,1,1,2,0,18852.72,70,1358
+2025,Specialist,Network 05,Plus,North,63,0,0,0,0,0,15419.37,63,1089
+2025,Specialist,Network 06,Core,Central,72,4,0,2,0,2,15113.22,68,1261
+2025,Specialist,Network 06,Core,Coastal,52,4,2,1,1,0,10332.73,48,983
+2025,Specialist,Network 06,Core,North,73,5,1,0,2,2,14950.72,68,1168
+2025,Specialist,Network 06,Plus,Central,49,5,2,0,2,1,11079.05,44,913
+2025,Specialist,Network 06,Plus,Coastal,74,6,1,1,2,2,17854.5,68,1171
+2025,Specialist,Network 06,Plus,North,66,7,1,5,1,0,14559.07,59,1233
+2025,Specialist,Network 07,Core,Central,66,4,3,0,1,0,12947.74,62,1261
+2025,Specialist,Network 07,Core,Coastal,68,6,2,2,1,1,13737.22,62,1277
+2025,Specialist,Network 07,Core,North,67,1,1,0,0,0,14399.07,66,1070
+2025,Specialist,Network 07,Plus,Central,65,2,0,1,1,0,15257.38,63,1140
+2025,Specialist,Network 07,Plus,Coastal,57,0,0,0,0,0,14353.85,57,939
+2025,Specialist,Network 07,Plus,North,59,1,0,1,0,0,14408.12,58,1003
+2025,Specialist,Network 08,Core,Central,65,8,2,3,0,3,12642.2,57,1208
+2025,Specialist,Network 08,Core,Coastal,95,6,3,1,2,0,19341.75,89,1736
+2025,Specialist,Network 08,Core,North,72,5,0,1,0,4,14622.61,67,1343
+2025,Specialist,Network 08,Plus,Central,54,4,2,2,0,0,13201.13,50,935
+2025,Specialist,Network 08,Plus,Coastal,69,4,0,0,2,2,17050.23,65,1396
+2025,Specialist,Network 08,Plus,North,60,3,2,1,0,0,14931.16,57,1032
+2025,Specialist,Network 09,Core,Central,67,5,2,0,2,1,14076.89,62,1242
+2025,Specialist,Network 09,Core,Coastal,72,3,0,2,1,0,15726.69,69,1458
+2025,Specialist,Network 09,Core,North,63,3,2,0,0,1,12800.64,60,1279
+2025,Specialist,Network 09,Plus,Central,63,6,0,1,3,2,13888.09,57,1322
+2025,Specialist,Network 09,Plus,Coastal,76,3,0,3,0,0,18273.34,73,1443
+2025,Specialist,Network 09,Plus,North,50,2,0,1,1,0,11309.44,48,964
+2025,Specialist,Network 10,Core,Central,74,5,3,0,2,0,15174.34,69,1380
+2025,Specialist,Network 10,Core,Coastal,74,4,0,2,1,1,14941.02,70,1251
+2025,Specialist,Network 10,Core,North,53,3,1,1,0,1,11125.26,50,1003
+2025,Specialist,Network 10,Plus,Central,57,4,0,3,1,0,14030.43,53,1004
+2025,Specialist,Network 10,Plus,Coastal,73,2,0,1,0,1,17486.48,71,1353
+2025,Specialist,Network 10,Plus,North,71,2,1,0,0,1,18698.32,69,1130
+2025,Specialist,Network 11,Core,Central,61,3,0,0,2,1,13105.44,58,872
+2025,Specialist,Network 11,Core,Coastal,69,5,1,1,2,1,14663.56,64,1317
+2025,Specialist,Network 11,Core,North,48,0,0,0,0,0,10803.87,48,954
+2025,Specialist,Network 11,Plus,Central,64,2,0,1,0,1,16677.54,62,1216
+2025,Specialist,Network 11,Plus,Coastal,75,5,0,3,2,0,17951.47,70,1446
+2025,Specialist,Network 11,Plus,North,69,6,2,0,3,1,16253.29,63,1158
+2025,Specialist,Network 12,Core,Central,72,7,0,3,2,2,14792.52,65,1310
+2025,Specialist,Network 12,Core,Coastal,86,3,0,1,2,0,18627.03,83,1664
+2025,Specialist,Network 12,Core,North,66,1,0,1,0,0,14080.69,65,1297
+2025,Specialist,Network 12,Plus,Central,69,8,3,1,2,2,16429.87,61,1266
+2025,Specialist,Network 12,Plus,Coastal,65,4,0,3,1,0,16508.36,61,1054
+2025,Specialist,Network 12,Plus,North,61,7,1,1,2,3,14384.88,54,1134

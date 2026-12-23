@@ -1,0 +1,2007 @@
+<?xml version='1.0' encoding='utf-8'?>
+<workbook version="10.5" original-version="10.5" source-platform="win" source-build="10.5.0 (10500.18.0109.1050)" xmlns:user="http://www.tableausoftware.com/xml/user">
+  <datasources>
+    <datasource name="federated.population" caption="Population" inline="true" version="10.5">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="Population.csv" name="textscan.population">
+            <connection class="textscan" directory="Data" filename="Population.csv" password="" server="" ver="1.0" author-locale="en_US" />
+          </named-connection>
+        </named-connections>
+        <relation connection="textscan.population" name="Population.csv" table="[Population.csv]" type="table">
+          <columns character-set="UTF-8" header="yes" locale="en_US" separator="," start-row="0">
+            <column datatype="string" name="PlanYear" ordinal="0" />
+            <column datatype="string" name="MonthLabel" ordinal="1" />
+            <column datatype="string" name="Plan" ordinal="2" />
+            <column datatype="string" name="Region" ordinal="3" />
+            <column datatype="string" name="AgeBand" ordinal="4" />
+            <column datatype="integer" name="Exposure" ordinal="5" />
+            <column datatype="integer" name="FinalClaims" ordinal="6" />
+            <column datatype="real" name="Payments" ordinal="7" />
+            <column datatype="integer" name="Denied" ordinal="8" />
+            <column datatype="integer" name="EDVisits" ordinal="9" />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class="column">
+            <remote-name>PlanYear</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[PlanYear]</local-name>
+            <parent-name>[Population.csv]</parent-name>
+            <remote-alias>PlanYear</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>MonthLabel</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[MonthLabel]</local-name>
+            <parent-name>[Population.csv]</parent-name>
+            <remote-alias>MonthLabel</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Plan</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Plan]</local-name>
+            <parent-name>[Population.csv]</parent-name>
+            <remote-alias>Plan</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Region</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Region]</local-name>
+            <parent-name>[Population.csv]</parent-name>
+            <remote-alias>Region</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>AgeBand</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[AgeBand]</local-name>
+            <parent-name>[Population.csv]</parent-name>
+            <remote-alias>AgeBand</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Exposure</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Exposure]</local-name>
+            <parent-name>[Population.csv]</parent-name>
+            <remote-alias>Exposure</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>FinalClaims</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[FinalClaims]</local-name>
+            <parent-name>[Population.csv]</parent-name>
+            <remote-alias>FinalClaims</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Payments</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Payments]</local-name>
+            <parent-name>[Population.csv]</parent-name>
+            <remote-alias>Payments</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Denied</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Denied]</local-name>
+            <parent-name>[Population.csv]</parent-name>
+            <remote-alias>Denied</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>EDVisits</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[EDVisits]</local-name>
+            <parent-name>[Population.csv]</parent-name>
+            <remote-alias>EDVisits</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled="yes" />
+      <column name="[PlanYear]" datatype="string" role="dimension" type="nominal" />
+      <column name="[MonthLabel]" datatype="string" role="dimension" type="nominal" />
+      <column name="[Plan]" datatype="string" role="dimension" type="nominal" />
+      <column name="[Region]" datatype="string" role="dimension" type="nominal" />
+      <column name="[AgeBand]" datatype="string" role="dimension" type="nominal" />
+      <column name="[Exposure]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+      <column name="[FinalClaims]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+      <column name="[Payments]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+      <column name="[Denied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+      <column name="[EDVisits]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+      <column name="[PaidPMPM]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)">
+        <calculation class="tableau" formula="SUM([Payments]) / SUM([Exposure])" />
+      </column>
+      <column name="[DenialRate]" datatype="real" role="measure" type="quantitative" default-format="p0.00%">
+        <calculation class="tableau" formula="SUM([Denied]) / SUM([FinalClaims])" />
+      </column>
+      <column name="[EDRate]" datatype="real" role="measure" type="quantitative" default-format="n#,##0.0">
+        <calculation class="tableau" formula="12000.0 * SUM([EDVisits]) / SUM([Exposure])" />
+      </column>
+    </datasource>
+    <datasource name="federated.bridge" caption="Bridge" inline="true" version="10.5">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="Bridge.csv" name="textscan.bridge">
+            <connection class="textscan" directory="Data" filename="Bridge.csv" password="" server="" ver="1.0" author-locale="en_US" />
+          </named-connection>
+        </named-connections>
+        <relation connection="textscan.bridge" name="Bridge.csv" table="[Bridge.csv]" type="table">
+          <columns character-set="UTF-8" header="yes" locale="en_US" separator="," start-row="0">
+            <column datatype="string" name="Service" ordinal="0" />
+            <column datatype="real" name="BasePMPM" ordinal="1" />
+            <column datatype="real" name="CurrentPMPM" ordinal="2" />
+            <column datatype="real" name="UseEffect" ordinal="3" />
+            <column datatype="real" name="PriceMixEffect" ordinal="4" />
+            <column datatype="real" name="NetChange" ordinal="5" />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class="column">
+            <remote-name>Service</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Service]</local-name>
+            <parent-name>[Bridge.csv]</parent-name>
+            <remote-alias>Service</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>BasePMPM</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[BasePMPM]</local-name>
+            <parent-name>[Bridge.csv]</parent-name>
+            <remote-alias>BasePMPM</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CurrentPMPM</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[CurrentPMPM]</local-name>
+            <parent-name>[Bridge.csv]</parent-name>
+            <remote-alias>CurrentPMPM</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>UseEffect</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[UseEffect]</local-name>
+            <parent-name>[Bridge.csv]</parent-name>
+            <remote-alias>UseEffect</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>PriceMixEffect</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[PriceMixEffect]</local-name>
+            <parent-name>[Bridge.csv]</parent-name>
+            <remote-alias>PriceMixEffect</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>NetChange</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[NetChange]</local-name>
+            <parent-name>[Bridge.csv]</parent-name>
+            <remote-alias>NetChange</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled="yes" />
+      <column name="[Service]" datatype="string" role="dimension" type="nominal" />
+      <column name="[BasePMPM]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+      <column name="[CurrentPMPM]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+      <column name="[UseEffect]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+      <column name="[PriceMixEffect]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+      <column name="[NetChange]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+    </datasource>
+    <datasource name="federated.review" caption="Review" inline="true" version="10.5">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="Review.csv" name="textscan.review">
+            <connection class="textscan" directory="Data" filename="Review.csv" password="" server="" ver="1.0" author-locale="en_US" />
+          </named-connection>
+        </named-connections>
+        <relation connection="textscan.review" name="Review.csv" table="[Review.csv]" type="table">
+          <columns character-set="UTF-8" header="yes" locale="en_US" separator="," start-row="0">
+            <column datatype="string" name="PlanYear" ordinal="0" />
+            <column datatype="string" name="Service" ordinal="1" />
+            <column datatype="string" name="Facility" ordinal="2" />
+            <column datatype="string" name="Plan" ordinal="3" />
+            <column datatype="string" name="Region" ordinal="4" />
+            <column datatype="integer" name="FinalClaims" ordinal="5" />
+            <column datatype="integer" name="Denied" ordinal="6" />
+            <column datatype="integer" name="AuthDenied" ordinal="7" />
+            <column datatype="integer" name="CodingDenied" ordinal="8" />
+            <column datatype="integer" name="DocumentDenied" ordinal="9" />
+            <column datatype="integer" name="EligibilityDenied" ordinal="10" />
+            <column datatype="real" name="Payments" ordinal="11" />
+            <column datatype="integer" name="PaidEvents" ordinal="12" />
+            <column datatype="integer" name="ProcessingDays" ordinal="13" />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class="column">
+            <remote-name>PlanYear</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[PlanYear]</local-name>
+            <parent-name>[Review.csv]</parent-name>
+            <remote-alias>PlanYear</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Service</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Service]</local-name>
+            <parent-name>[Review.csv]</parent-name>
+            <remote-alias>Service</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Facility</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Facility]</local-name>
+            <parent-name>[Review.csv]</parent-name>
+            <remote-alias>Facility</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Plan</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Plan]</local-name>
+            <parent-name>[Review.csv]</parent-name>
+            <remote-alias>Plan</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Region</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Region]</local-name>
+            <parent-name>[Review.csv]</parent-name>
+            <remote-alias>Region</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>FinalClaims</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[FinalClaims]</local-name>
+            <parent-name>[Review.csv]</parent-name>
+            <remote-alias>FinalClaims</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Denied</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Denied]</local-name>
+            <parent-name>[Review.csv]</parent-name>
+            <remote-alias>Denied</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>AuthDenied</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[AuthDenied]</local-name>
+            <parent-name>[Review.csv]</parent-name>
+            <remote-alias>AuthDenied</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CodingDenied</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[CodingDenied]</local-name>
+            <parent-name>[Review.csv]</parent-name>
+            <remote-alias>CodingDenied</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>DocumentDenied</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[DocumentDenied]</local-name>
+            <parent-name>[Review.csv]</parent-name>
+            <remote-alias>DocumentDenied</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>EligibilityDenied</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[EligibilityDenied]</local-name>
+            <parent-name>[Review.csv]</parent-name>
+            <remote-alias>EligibilityDenied</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Payments</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Payments]</local-name>
+            <parent-name>[Review.csv]</parent-name>
+            <remote-alias>Payments</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>PaidEvents</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[PaidEvents]</local-name>
+            <parent-name>[Review.csv]</parent-name>
+            <remote-alias>PaidEvents</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>ProcessingDays</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[ProcessingDays]</local-name>
+            <parent-name>[Review.csv]</parent-name>
+            <remote-alias>ProcessingDays</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled="yes" />
+      <column name="[PlanYear]" datatype="string" role="dimension" type="nominal" />
+      <column name="[Service]" datatype="string" role="dimension" type="nominal" />
+      <column name="[Facility]" datatype="string" role="dimension" type="nominal" />
+      <column name="[Plan]" datatype="string" role="dimension" type="nominal" />
+      <column name="[Region]" datatype="string" role="dimension" type="nominal" />
+      <column name="[FinalClaims]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+      <column name="[Denied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+      <column name="[AuthDenied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+      <column name="[CodingDenied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+      <column name="[DocumentDenied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+      <column name="[EligibilityDenied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+      <column name="[Payments]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+      <column name="[PaidEvents]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+      <column name="[ProcessingDays]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+      <column name="[DeniedShare]" datatype="real" role="measure" type="quantitative" default-format="p0.00%">
+        <calculation class="tableau" formula="SUM([Denied]) / SUM([FinalClaims])" />
+      </column>
+      <column name="[PaidPerEvent]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)">
+        <calculation class="tableau" formula="IF SUM([PaidEvents]) &gt; 0 THEN SUM([Payments]) / SUM([PaidEvents]) END" />
+      </column>
+      <column name="[MeanDays]" datatype="real" role="measure" type="quantitative" default-format="n#,##0.0">
+        <calculation class="tableau" formula="SUM([ProcessingDays]) / SUM([FinalClaims])" />
+      </column>
+    </datasource>
+    <datasource name="federated.members" caption="Members" inline="true" version="10.5">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="Members.csv" name="textscan.members">
+            <connection class="textscan" directory="Data" filename="Members.csv" password="" server="" ver="1.0" author-locale="en_US" />
+          </named-connection>
+        </named-connections>
+        <relation connection="textscan.members" name="Members.csv" table="[Members.csv]" type="table">
+          <columns character-set="UTF-8" header="yes" locale="en_US" separator="," start-row="0">
+            <column datatype="string" name="PlanYear" ordinal="0" />
+            <column datatype="string" name="Plan" ordinal="1" />
+            <column datatype="string" name="Region" ordinal="2" />
+            <column datatype="string" name="AgeBand" ordinal="3" />
+            <column datatype="integer" name="Enrolled" ordinal="4" />
+            <column datatype="integer" name="Exposure" ordinal="5" />
+            <column datatype="real" name="Payments" ordinal="6" />
+            <column datatype="integer" name="HighMembers" ordinal="7" />
+            <column datatype="real" name="HighPaid" ordinal="8" />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class="column">
+            <remote-name>PlanYear</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[PlanYear]</local-name>
+            <parent-name>[Members.csv]</parent-name>
+            <remote-alias>PlanYear</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Plan</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Plan]</local-name>
+            <parent-name>[Members.csv]</parent-name>
+            <remote-alias>Plan</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Region</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Region]</local-name>
+            <parent-name>[Members.csv]</parent-name>
+            <remote-alias>Region</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>AgeBand</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[AgeBand]</local-name>
+            <parent-name>[Members.csv]</parent-name>
+            <remote-alias>AgeBand</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Enrolled</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Enrolled]</local-name>
+            <parent-name>[Members.csv]</parent-name>
+            <remote-alias>Enrolled</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Exposure</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Exposure]</local-name>
+            <parent-name>[Members.csv]</parent-name>
+            <remote-alias>Exposure</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Payments</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Payments]</local-name>
+            <parent-name>[Members.csv]</parent-name>
+            <remote-alias>Payments</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>HighMembers</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[HighMembers]</local-name>
+            <parent-name>[Members.csv]</parent-name>
+            <remote-alias>HighMembers</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>HighPaid</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[HighPaid]</local-name>
+            <parent-name>[Members.csv]</parent-name>
+            <remote-alias>HighPaid</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled="yes" />
+      <column name="[PlanYear]" datatype="string" role="dimension" type="nominal" />
+      <column name="[Plan]" datatype="string" role="dimension" type="nominal" />
+      <column name="[Region]" datatype="string" role="dimension" type="nominal" />
+      <column name="[AgeBand]" datatype="string" role="dimension" type="nominal" />
+      <column name="[Enrolled]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+      <column name="[Exposure]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+      <column name="[Payments]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+      <column name="[HighMembers]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+      <column name="[HighPaid]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+      <column name="[SpendShare]" datatype="real" role="measure" type="quantitative" default-format="p0.00%">
+        <calculation class="tableau" formula="SUM([HighPaid]) / SUM([Payments])" />
+      </column>
+      <column name="[HighShare]" datatype="real" role="measure" type="quantitative" default-format="p0.00%">
+        <calculation class="tableau" formula="SUM([HighMembers]) / SUM([Enrolled])" />
+      </column>
+      <column name="[AgePMPM]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)">
+        <calculation class="tableau" formula="SUM([Payments]) / SUM([Exposure])" />
+      </column>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name="Paid per member month">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Population" name="federated.population" />
+          </datasources>
+          <datasource-dependencies datasource="federated.population">
+            <column name="[PlanYear]" datatype="string" role="dimension" type="nominal" />
+            <column name="[MonthLabel]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Plan]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Region]" datatype="string" role="dimension" type="nominal" />
+            <column name="[AgeBand]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Exposure]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[FinalClaims]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[Payments]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[Denied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[EDVisits]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[PaidPMPM]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)">
+              <calculation class="tableau" formula="SUM([Payments]) / SUM([Exposure])" />
+            </column>
+            <column name="[DenialRate]" datatype="real" role="measure" type="quantitative" default-format="p0.00%">
+              <calculation class="tableau" formula="SUM([Denied]) / SUM([FinalClaims])" />
+            </column>
+            <column name="[EDRate]" datatype="real" role="measure" type="quantitative" default-format="n#,##0.0">
+              <calculation class="tableau" formula="12000.0 * SUM([EDVisits]) / SUM([Exposure])" />
+            </column>
+            <column-instance column="[PlanYear]" derivation="None" name="[none:PlanYear:nk]" pivot="key" type="nominal" />
+            <column-instance column="[PaidPMPM]" derivation="User" name="[usr:PaidPMPM:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane>
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.population].[usr:PaidPMPM:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#08796E" />
+                <format attr="mark-labels-show" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.population].[none:PlanYear:nk]</rows>
+        <cols>[federated.population].[usr:PaidPMPM:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="Emergency visits per 1,000 member-years">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Population" name="federated.population" />
+          </datasources>
+          <datasource-dependencies datasource="federated.population">
+            <column name="[PlanYear]" datatype="string" role="dimension" type="nominal" />
+            <column name="[MonthLabel]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Plan]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Region]" datatype="string" role="dimension" type="nominal" />
+            <column name="[AgeBand]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Exposure]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[FinalClaims]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[Payments]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[Denied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[EDVisits]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[PaidPMPM]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)">
+              <calculation class="tableau" formula="SUM([Payments]) / SUM([Exposure])" />
+            </column>
+            <column name="[DenialRate]" datatype="real" role="measure" type="quantitative" default-format="p0.00%">
+              <calculation class="tableau" formula="SUM([Denied]) / SUM([FinalClaims])" />
+            </column>
+            <column name="[EDRate]" datatype="real" role="measure" type="quantitative" default-format="n#,##0.0">
+              <calculation class="tableau" formula="12000.0 * SUM([EDVisits]) / SUM([Exposure])" />
+            </column>
+            <column-instance column="[Region]" derivation="None" name="[none:Region:nk]" pivot="key" type="nominal" />
+            <column-instance column="[PlanYear]" derivation="None" name="[none:PlanYear:nk]" pivot="key" type="nominal" />
+            <column-instance column="[EDRate]" derivation="User" name="[usr:EDRate:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane>
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.population].[usr:EDRate:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#B55B37" />
+                <format attr="mark-labels-show" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.population].[none:Region:nk] / [federated.population].[none:PlanYear:nk])</rows>
+        <cols>[federated.population].[usr:EDRate:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="PMPM trend by service month">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Population" name="federated.population" />
+          </datasources>
+          <datasource-dependencies datasource="federated.population">
+            <column name="[PlanYear]" datatype="string" role="dimension" type="nominal" />
+            <column name="[MonthLabel]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Plan]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Region]" datatype="string" role="dimension" type="nominal" />
+            <column name="[AgeBand]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Exposure]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[FinalClaims]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[Payments]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[Denied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[EDVisits]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[PaidPMPM]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)">
+              <calculation class="tableau" formula="SUM([Payments]) / SUM([Exposure])" />
+            </column>
+            <column name="[DenialRate]" datatype="real" role="measure" type="quantitative" default-format="p0.00%">
+              <calculation class="tableau" formula="SUM([Denied]) / SUM([FinalClaims])" />
+            </column>
+            <column name="[EDRate]" datatype="real" role="measure" type="quantitative" default-format="n#,##0.0">
+              <calculation class="tableau" formula="12000.0 * SUM([EDVisits]) / SUM([Exposure])" />
+            </column>
+            <column-instance column="[MonthLabel]" derivation="None" name="[none:MonthLabel:nk]" pivot="key" type="nominal" />
+            <column-instance column="[PaidPMPM]" derivation="User" name="[usr:PaidPMPM:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane>
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#266B83" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.population].[usr:PaidPMPM:qk]</rows>
+        <cols>[federated.population].[none:MonthLabel:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="Plan payments by product">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Population" name="federated.population" />
+          </datasources>
+          <datasource-dependencies datasource="federated.population">
+            <column name="[PlanYear]" datatype="string" role="dimension" type="nominal" />
+            <column name="[MonthLabel]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Plan]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Region]" datatype="string" role="dimension" type="nominal" />
+            <column name="[AgeBand]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Exposure]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[FinalClaims]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[Payments]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[Denied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[EDVisits]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[PaidPMPM]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)">
+              <calculation class="tableau" formula="SUM([Payments]) / SUM([Exposure])" />
+            </column>
+            <column name="[DenialRate]" datatype="real" role="measure" type="quantitative" default-format="p0.00%">
+              <calculation class="tableau" formula="SUM([Denied]) / SUM([FinalClaims])" />
+            </column>
+            <column name="[EDRate]" datatype="real" role="measure" type="quantitative" default-format="n#,##0.0">
+              <calculation class="tableau" formula="12000.0 * SUM([EDVisits]) / SUM([Exposure])" />
+            </column>
+            <column-instance column="[Plan]" derivation="None" name="[none:Plan:nk]" pivot="key" type="nominal" />
+            <column-instance column="[PlanYear]" derivation="None" name="[none:PlanYear:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Payments]" derivation="Sum" name="[sum:Payments:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane>
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.population].[sum:Payments:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#08796E" />
+                <format attr="mark-labels-show" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.population].[none:Plan:nk] / [federated.population].[none:PlanYear:nk])</rows>
+        <cols>[federated.population].[sum:Payments:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="Change in paid PMPM by service">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Bridge" name="federated.bridge" />
+          </datasources>
+          <datasource-dependencies datasource="federated.bridge">
+            <column name="[Service]" datatype="string" role="dimension" type="nominal" />
+            <column name="[BasePMPM]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[CurrentPMPM]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[UseEffect]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[PriceMixEffect]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[NetChange]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column-instance column="[Service]" derivation="None" name="[none:Service:nk]" pivot="key" type="nominal" />
+            <column-instance column="[NetChange]" derivation="Sum" name="[sum:NetChange:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane>
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.bridge].[sum:NetChange:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#B55B37" />
+                <format attr="mark-labels-show" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.bridge].[none:Service:nk]</rows>
+        <cols>[federated.bridge].[sum:NetChange:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="Current PMPM by service">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Bridge" name="federated.bridge" />
+          </datasources>
+          <datasource-dependencies datasource="federated.bridge">
+            <column name="[Service]" datatype="string" role="dimension" type="nominal" />
+            <column name="[BasePMPM]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[CurrentPMPM]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[UseEffect]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[PriceMixEffect]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[NetChange]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column-instance column="[Service]" derivation="None" name="[none:Service:nk]" pivot="key" type="nominal" />
+            <column-instance column="[CurrentPMPM]" derivation="Sum" name="[sum:CurrentPMPM:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane>
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.bridge].[sum:CurrentPMPM:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#08796E" />
+                <format attr="mark-labels-show" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.bridge].[none:Service:nk]</rows>
+        <cols>[federated.bridge].[sum:CurrentPMPM:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="Effect of changing utilization">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Bridge" name="federated.bridge" />
+          </datasources>
+          <datasource-dependencies datasource="federated.bridge">
+            <column name="[Service]" datatype="string" role="dimension" type="nominal" />
+            <column name="[BasePMPM]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[CurrentPMPM]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[UseEffect]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[PriceMixEffect]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[NetChange]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column-instance column="[Service]" derivation="None" name="[none:Service:nk]" pivot="key" type="nominal" />
+            <column-instance column="[UseEffect]" derivation="Sum" name="[sum:UseEffect:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane>
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.bridge].[sum:UseEffect:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#266B83" />
+                <format attr="mark-labels-show" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.bridge].[none:Service:nk]</rows>
+        <cols>[federated.bridge].[sum:UseEffect:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="Effect of unit cost and mix">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Bridge" name="federated.bridge" />
+          </datasources>
+          <datasource-dependencies datasource="federated.bridge">
+            <column name="[Service]" datatype="string" role="dimension" type="nominal" />
+            <column name="[BasePMPM]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[CurrentPMPM]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[UseEffect]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[PriceMixEffect]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[NetChange]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column-instance column="[Service]" derivation="None" name="[none:Service:nk]" pivot="key" type="nominal" />
+            <column-instance column="[PriceMixEffect]" derivation="Sum" name="[sum:PriceMixEffect:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane>
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.bridge].[sum:PriceMixEffect:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#B55B37" />
+                <format attr="mark-labels-show" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.bridge].[none:Service:nk]</rows>
+        <cols>[federated.bridge].[sum:PriceMixEffect:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="Denial rate by service">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Review" name="federated.review" />
+          </datasources>
+          <datasource-dependencies datasource="federated.review">
+            <column name="[PlanYear]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Service]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Facility]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Plan]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Region]" datatype="string" role="dimension" type="nominal" />
+            <column name="[FinalClaims]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[Denied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[AuthDenied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[CodingDenied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[DocumentDenied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[EligibilityDenied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[Payments]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[PaidEvents]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[ProcessingDays]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[DeniedShare]" datatype="real" role="measure" type="quantitative" default-format="p0.00%">
+              <calculation class="tableau" formula="SUM([Denied]) / SUM([FinalClaims])" />
+            </column>
+            <column name="[PaidPerEvent]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)">
+              <calculation class="tableau" formula="IF SUM([PaidEvents]) &gt; 0 THEN SUM([Payments]) / SUM([PaidEvents]) END" />
+            </column>
+            <column name="[MeanDays]" datatype="real" role="measure" type="quantitative" default-format="n#,##0.0">
+              <calculation class="tableau" formula="SUM([ProcessingDays]) / SUM([FinalClaims])" />
+            </column>
+            <column-instance column="[Service]" derivation="None" name="[none:Service:nk]" pivot="key" type="nominal" />
+            <column-instance column="[PlanYear]" derivation="None" name="[none:PlanYear:nk]" pivot="key" type="nominal" />
+            <column-instance column="[DeniedShare]" derivation="User" name="[usr:DeniedShare:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane>
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.review].[usr:DeniedShare:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#B55B37" />
+                <format attr="mark-labels-show" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.review].[none:Service:nk] / [federated.review].[none:PlanYear:nk])</rows>
+        <cols>[federated.review].[usr:DeniedShare:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="Authorization denials">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Review" name="federated.review" />
+          </datasources>
+          <datasource-dependencies datasource="federated.review">
+            <column name="[PlanYear]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Service]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Facility]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Plan]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Region]" datatype="string" role="dimension" type="nominal" />
+            <column name="[FinalClaims]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[Denied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[AuthDenied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[CodingDenied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[DocumentDenied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[EligibilityDenied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[Payments]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[PaidEvents]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[ProcessingDays]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[DeniedShare]" datatype="real" role="measure" type="quantitative" default-format="p0.00%">
+              <calculation class="tableau" formula="SUM([Denied]) / SUM([FinalClaims])" />
+            </column>
+            <column name="[PaidPerEvent]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)">
+              <calculation class="tableau" formula="IF SUM([PaidEvents]) &gt; 0 THEN SUM([Payments]) / SUM([PaidEvents]) END" />
+            </column>
+            <column name="[MeanDays]" datatype="real" role="measure" type="quantitative" default-format="n#,##0.0">
+              <calculation class="tableau" formula="SUM([ProcessingDays]) / SUM([FinalClaims])" />
+            </column>
+            <column-instance column="[Service]" derivation="None" name="[none:Service:nk]" pivot="key" type="nominal" />
+            <column-instance column="[PlanYear]" derivation="None" name="[none:PlanYear:nk]" pivot="key" type="nominal" />
+            <column-instance column="[AuthDenied]" derivation="Sum" name="[sum:AuthDenied:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane>
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.review].[sum:AuthDenied:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#266B83" />
+                <format attr="mark-labels-show" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.review].[none:Service:nk] / [federated.review].[none:PlanYear:nk])</rows>
+        <cols>[federated.review].[sum:AuthDenied:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="Denied claims by service">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Review" name="federated.review" />
+          </datasources>
+          <datasource-dependencies datasource="federated.review">
+            <column name="[PlanYear]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Service]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Facility]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Plan]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Region]" datatype="string" role="dimension" type="nominal" />
+            <column name="[FinalClaims]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[Denied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[AuthDenied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[CodingDenied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[DocumentDenied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[EligibilityDenied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[Payments]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[PaidEvents]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[ProcessingDays]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[DeniedShare]" datatype="real" role="measure" type="quantitative" default-format="p0.00%">
+              <calculation class="tableau" formula="SUM([Denied]) / SUM([FinalClaims])" />
+            </column>
+            <column name="[PaidPerEvent]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)">
+              <calculation class="tableau" formula="IF SUM([PaidEvents]) &gt; 0 THEN SUM([Payments]) / SUM([PaidEvents]) END" />
+            </column>
+            <column name="[MeanDays]" datatype="real" role="measure" type="quantitative" default-format="n#,##0.0">
+              <calculation class="tableau" formula="SUM([ProcessingDays]) / SUM([FinalClaims])" />
+            </column>
+            <column-instance column="[Service]" derivation="None" name="[none:Service:nk]" pivot="key" type="nominal" />
+            <column-instance column="[PlanYear]" derivation="None" name="[none:PlanYear:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Denied]" derivation="Sum" name="[sum:Denied:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane>
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.review].[sum:Denied:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#08796E" />
+                <format attr="mark-labels-show" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.review].[none:Service:nk] / [federated.review].[none:PlanYear:nk])</rows>
+        <cols>[federated.review].[sum:Denied:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="Average processing days">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Review" name="federated.review" />
+          </datasources>
+          <datasource-dependencies datasource="federated.review">
+            <column name="[PlanYear]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Service]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Facility]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Plan]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Region]" datatype="string" role="dimension" type="nominal" />
+            <column name="[FinalClaims]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[Denied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[AuthDenied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[CodingDenied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[DocumentDenied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[EligibilityDenied]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[Payments]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[PaidEvents]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[ProcessingDays]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[DeniedShare]" datatype="real" role="measure" type="quantitative" default-format="p0.00%">
+              <calculation class="tableau" formula="SUM([Denied]) / SUM([FinalClaims])" />
+            </column>
+            <column name="[PaidPerEvent]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)">
+              <calculation class="tableau" formula="IF SUM([PaidEvents]) &gt; 0 THEN SUM([Payments]) / SUM([PaidEvents]) END" />
+            </column>
+            <column name="[MeanDays]" datatype="real" role="measure" type="quantitative" default-format="n#,##0.0">
+              <calculation class="tableau" formula="SUM([ProcessingDays]) / SUM([FinalClaims])" />
+            </column>
+            <column-instance column="[Service]" derivation="None" name="[none:Service:nk]" pivot="key" type="nominal" />
+            <column-instance column="[PlanYear]" derivation="None" name="[none:PlanYear:nk]" pivot="key" type="nominal" />
+            <column-instance column="[MeanDays]" derivation="User" name="[usr:MeanDays:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane>
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.review].[usr:MeanDays:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#266B83" />
+                <format attr="mark-labels-show" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.review].[none:Service:nk] / [federated.review].[none:PlanYear:nk])</rows>
+        <cols>[federated.review].[usr:MeanDays:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="Paid PMPM by age">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Members" name="federated.members" />
+          </datasources>
+          <datasource-dependencies datasource="federated.members">
+            <column name="[PlanYear]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Plan]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Region]" datatype="string" role="dimension" type="nominal" />
+            <column name="[AgeBand]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Enrolled]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[Exposure]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[Payments]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[HighMembers]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[HighPaid]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[SpendShare]" datatype="real" role="measure" type="quantitative" default-format="p0.00%">
+              <calculation class="tableau" formula="SUM([HighPaid]) / SUM([Payments])" />
+            </column>
+            <column name="[HighShare]" datatype="real" role="measure" type="quantitative" default-format="p0.00%">
+              <calculation class="tableau" formula="SUM([HighMembers]) / SUM([Enrolled])" />
+            </column>
+            <column name="[AgePMPM]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)">
+              <calculation class="tableau" formula="SUM([Payments]) / SUM([Exposure])" />
+            </column>
+            <column-instance column="[AgeBand]" derivation="None" name="[none:AgeBand:nk]" pivot="key" type="nominal" />
+            <column-instance column="[PlanYear]" derivation="None" name="[none:PlanYear:nk]" pivot="key" type="nominal" />
+            <column-instance column="[AgePMPM]" derivation="User" name="[usr:AgePMPM:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane>
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.members].[usr:AgePMPM:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#08796E" />
+                <format attr="mark-labels-show" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.members].[none:AgeBand:nk] / [federated.members].[none:PlanYear:nk])</rows>
+        <cols>[federated.members].[usr:AgePMPM:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="Members above the spending threshold">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Members" name="federated.members" />
+          </datasources>
+          <datasource-dependencies datasource="federated.members">
+            <column name="[PlanYear]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Plan]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Region]" datatype="string" role="dimension" type="nominal" />
+            <column name="[AgeBand]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Enrolled]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[Exposure]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[Payments]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[HighMembers]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[HighPaid]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[SpendShare]" datatype="real" role="measure" type="quantitative" default-format="p0.00%">
+              <calculation class="tableau" formula="SUM([HighPaid]) / SUM([Payments])" />
+            </column>
+            <column name="[HighShare]" datatype="real" role="measure" type="quantitative" default-format="p0.00%">
+              <calculation class="tableau" formula="SUM([HighMembers]) / SUM([Enrolled])" />
+            </column>
+            <column name="[AgePMPM]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)">
+              <calculation class="tableau" formula="SUM([Payments]) / SUM([Exposure])" />
+            </column>
+            <column-instance column="[AgeBand]" derivation="None" name="[none:AgeBand:nk]" pivot="key" type="nominal" />
+            <column-instance column="[PlanYear]" derivation="None" name="[none:PlanYear:nk]" pivot="key" type="nominal" />
+            <column-instance column="[HighMembers]" derivation="Sum" name="[sum:HighMembers:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane>
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.members].[sum:HighMembers:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#266B83" />
+                <format attr="mark-labels-show" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.members].[none:AgeBand:nk] / [federated.members].[none:PlanYear:nk])</rows>
+        <cols>[federated.members].[sum:HighMembers:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="High spend share of payments">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Members" name="federated.members" />
+          </datasources>
+          <datasource-dependencies datasource="federated.members">
+            <column name="[PlanYear]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Plan]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Region]" datatype="string" role="dimension" type="nominal" />
+            <column name="[AgeBand]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Enrolled]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[Exposure]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[Payments]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[HighMembers]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[HighPaid]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[SpendShare]" datatype="real" role="measure" type="quantitative" default-format="p0.00%">
+              <calculation class="tableau" formula="SUM([HighPaid]) / SUM([Payments])" />
+            </column>
+            <column name="[HighShare]" datatype="real" role="measure" type="quantitative" default-format="p0.00%">
+              <calculation class="tableau" formula="SUM([HighMembers]) / SUM([Enrolled])" />
+            </column>
+            <column name="[AgePMPM]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)">
+              <calculation class="tableau" formula="SUM([Payments]) / SUM([Exposure])" />
+            </column>
+            <column-instance column="[AgeBand]" derivation="None" name="[none:AgeBand:nk]" pivot="key" type="nominal" />
+            <column-instance column="[PlanYear]" derivation="None" name="[none:PlanYear:nk]" pivot="key" type="nominal" />
+            <column-instance column="[SpendShare]" derivation="User" name="[usr:SpendShare:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane>
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.members].[usr:SpendShare:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#B55B37" />
+                <format attr="mark-labels-show" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.members].[none:AgeBand:nk] / [federated.members].[none:PlanYear:nk])</rows>
+        <cols>[federated.members].[usr:SpendShare:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="High spend share of members">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Members" name="federated.members" />
+          </datasources>
+          <datasource-dependencies datasource="federated.members">
+            <column name="[PlanYear]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Plan]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Region]" datatype="string" role="dimension" type="nominal" />
+            <column name="[AgeBand]" datatype="string" role="dimension" type="nominal" />
+            <column name="[Enrolled]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[Exposure]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[Payments]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[HighMembers]" datatype="integer" role="measure" type="quantitative" default-format="n#,##0" />
+            <column name="[HighPaid]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)" />
+            <column name="[SpendShare]" datatype="real" role="measure" type="quantitative" default-format="p0.00%">
+              <calculation class="tableau" formula="SUM([HighPaid]) / SUM([Payments])" />
+            </column>
+            <column name="[HighShare]" datatype="real" role="measure" type="quantitative" default-format="p0.00%">
+              <calculation class="tableau" formula="SUM([HighMembers]) / SUM([Enrolled])" />
+            </column>
+            <column name="[AgePMPM]" datatype="real" role="measure" type="quantitative" default-format="c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)">
+              <calculation class="tableau" formula="SUM([Payments]) / SUM([Exposure])" />
+            </column>
+            <column-instance column="[AgeBand]" derivation="None" name="[none:AgeBand:nk]" pivot="key" type="nominal" />
+            <column-instance column="[PlanYear]" derivation="None" name="[none:PlanYear:nk]" pivot="key" type="nominal" />
+            <column-instance column="[HighShare]" derivation="User" name="[usr:HighShare:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane>
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.members].[usr:HighShare:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#266B83" />
+                <format attr="mark-labels-show" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.members].[none:AgeBand:nk] / [federated.members].[none:PlanYear:nk])</rows>
+        <cols>[federated.members].[usr:HighShare:qk]</cols>
+      </table>
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard name="01 Plan performance">
+      <style />
+      <size maxwidth="1280" minwidth="1280" maxheight="850" minheight="850" />
+      <zones>
+        <zone type="layout-basic" id="1" x="0" y="0" h="100000" w="100000">
+          <zone id="2" name="Paid per member month" h="49000" w="49000" x="500" y="500" show-title="true">
+            <zone-style>
+              <format attr="margin" value="12" />
+            </zone-style>
+          </zone>
+          <zone id="3" name="Emergency visits per 1,000 member-years" h="49000" w="49000" x="50500" y="500" show-title="true">
+            <zone-style>
+              <format attr="margin" value="12" />
+            </zone-style>
+          </zone>
+          <zone id="4" name="PMPM trend by service month" h="49000" w="49000" x="500" y="50500" show-title="true">
+            <zone-style>
+              <format attr="margin" value="12" />
+            </zone-style>
+          </zone>
+          <zone id="5" name="Plan payments by product" h="49000" w="49000" x="50500" y="50500" show-title="true">
+            <zone-style>
+              <format attr="margin" value="12" />
+            </zone-style>
+          </zone>
+        </zone>
+      </zones>
+    </dashboard>
+    <dashboard name="02 Cost bridge">
+      <style />
+      <size maxwidth="1280" minwidth="1280" maxheight="850" minheight="850" />
+      <zones>
+        <zone type="layout-basic" id="1" x="0" y="0" h="100000" w="100000">
+          <zone id="2" name="Change in paid PMPM by service" h="49000" w="49000" x="500" y="500" show-title="true">
+            <zone-style>
+              <format attr="margin" value="12" />
+            </zone-style>
+          </zone>
+          <zone id="3" name="Current PMPM by service" h="49000" w="49000" x="50500" y="500" show-title="true">
+            <zone-style>
+              <format attr="margin" value="12" />
+            </zone-style>
+          </zone>
+          <zone id="4" name="Effect of changing utilization" h="49000" w="49000" x="500" y="50500" show-title="true">
+            <zone-style>
+              <format attr="margin" value="12" />
+            </zone-style>
+          </zone>
+          <zone id="5" name="Effect of unit cost and mix" h="49000" w="49000" x="50500" y="50500" show-title="true">
+            <zone-style>
+              <format attr="margin" value="12" />
+            </zone-style>
+          </zone>
+        </zone>
+      </zones>
+    </dashboard>
+    <dashboard name="03 Denial review">
+      <style />
+      <size maxwidth="1280" minwidth="1280" maxheight="850" minheight="850" />
+      <zones>
+        <zone type="layout-basic" id="1" x="0" y="0" h="100000" w="100000">
+          <zone id="2" name="Denial rate by service" h="49000" w="49000" x="500" y="500" show-title="true">
+            <zone-style>
+              <format attr="margin" value="12" />
+            </zone-style>
+          </zone>
+          <zone id="3" name="Authorization denials" h="49000" w="49000" x="50500" y="500" show-title="true">
+            <zone-style>
+              <format attr="margin" value="12" />
+            </zone-style>
+          </zone>
+          <zone id="4" name="Denied claims by service" h="49000" w="49000" x="500" y="50500" show-title="true">
+            <zone-style>
+              <format attr="margin" value="12" />
+            </zone-style>
+          </zone>
+          <zone id="5" name="Average processing days" h="49000" w="49000" x="50500" y="50500" show-title="true">
+            <zone-style>
+              <format attr="margin" value="12" />
+            </zone-style>
+          </zone>
+        </zone>
+      </zones>
+    </dashboard>
+    <dashboard name="04 Member spending">
+      <style />
+      <size maxwidth="1280" minwidth="1280" maxheight="850" minheight="850" />
+      <zones>
+        <zone type="layout-basic" id="1" x="0" y="0" h="100000" w="100000">
+          <zone id="2" name="Paid PMPM by age" h="49000" w="49000" x="500" y="500" show-title="true">
+            <zone-style>
+              <format attr="margin" value="12" />
+            </zone-style>
+          </zone>
+          <zone id="3" name="Members above the spending threshold" h="49000" w="49000" x="50500" y="500" show-title="true">
+            <zone-style>
+              <format attr="margin" value="12" />
+            </zone-style>
+          </zone>
+          <zone id="4" name="High spend share of payments" h="49000" w="49000" x="500" y="50500" show-title="true">
+            <zone-style>
+              <format attr="margin" value="12" />
+            </zone-style>
+          </zone>
+          <zone id="5" name="High spend share of members" h="49000" w="49000" x="50500" y="50500" show-title="true">
+            <zone-style>
+              <format attr="margin" value="12" />
+            </zone-style>
+          </zone>
+        </zone>
+      </zones>
+    </dashboard>
+  </dashboards>
+  <windows source-height="30">
+    <window class="dashboard" name="01 Plan performance">
+      <viewpoints>
+        <viewpoint name="Paid per member month">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Emergency visits per 1,000 member-years">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="PMPM trend by service month">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Plan payments by product">
+          <zoom type="entire-view" />
+        </viewpoint>
+      </viewpoints>
+      <active id="-1" />
+      <device-preview width="1280" height="850" />
+    </window>
+    <window class="dashboard" name="02 Cost bridge">
+      <viewpoints>
+        <viewpoint name="Change in paid PMPM by service">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Current PMPM by service">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Effect of changing utilization">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Effect of unit cost and mix">
+          <zoom type="entire-view" />
+        </viewpoint>
+      </viewpoints>
+      <active id="-1" />
+      <device-preview width="1280" height="850" />
+    </window>
+    <window class="dashboard" name="03 Denial review">
+      <viewpoints>
+        <viewpoint name="Denial rate by service">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Authorization denials">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Denied claims by service">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Average processing days">
+          <zoom type="entire-view" />
+        </viewpoint>
+      </viewpoints>
+      <active id="-1" />
+      <device-preview width="1280" height="850" />
+    </window>
+    <window class="dashboard" name="04 Member spending">
+      <viewpoints>
+        <viewpoint name="Paid PMPM by age">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Members above the spending threshold">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="High spend share of payments">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="High spend share of members">
+          <zoom type="entire-view" />
+        </viewpoint>
+      </viewpoints>
+      <active id="-1" />
+      <device-preview width="1280" height="850" />
+    </window>
+    <window class="worksheet" name="Paid per member month">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+    </window>
+    <window class="worksheet" name="Emergency visits per 1,000 member-years">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+    </window>
+    <window class="worksheet" name="PMPM trend by service month">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+    </window>
+    <window class="worksheet" name="Plan payments by product">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+    </window>
+    <window class="worksheet" name="Change in paid PMPM by service">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+    </window>
+    <window class="worksheet" name="Current PMPM by service">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+    </window>
+    <window class="worksheet" name="Effect of changing utilization">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+    </window>
+    <window class="worksheet" name="Effect of unit cost and mix">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+    </window>
+    <window class="worksheet" name="Denial rate by service">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+    </window>
+    <window class="worksheet" name="Authorization denials">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+    </window>
+    <window class="worksheet" name="Denied claims by service">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+    </window>
+    <window class="worksheet" name="Average processing days">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+    </window>
+    <window class="worksheet" name="Paid PMPM by age">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+    </window>
+    <window class="worksheet" name="Members above the spending threshold">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+    </window>
+    <window class="worksheet" name="High spend share of payments">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+    </window>
+    <window class="worksheet" name="High spend share of members">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view" />
+      </viewpoint>
+    </window>
+  </windows>
+</workbook>

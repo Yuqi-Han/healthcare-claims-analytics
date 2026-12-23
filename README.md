@@ -1,6 +1,6 @@
-# Healthcare Claims Analytics & BI Dashboard
+# Healthcare Claims Analytics | Power BI & Tableau
 
-[**Explore the live dashboard**](https://yuqi-han.github.io/healthcare-claims-analytics/) · [Download the Power BI project and CSVs](https://yuqi-han.github.io/healthcare-claims-analytics/Claims-BI.zip) · [Check the latest build](https://github.com/Yuqi-Han/healthcare-claims-analytics/actions)
+[**Explore the live dashboard**](https://yuqi-han.github.io/healthcare-claims-analytics/) · [Download the Power BI project and CSVs](https://yuqi-han.github.io/healthcare-claims-analytics/Claims-BI.zip) · [Download Tableau (.twbx)](https://github.com/Yuqi-Han/healthcare-claims-analytics/raw/refs/heads/main/Tableau/Healthcare-Claims-Tableau.twbx) · [Check the latest build](https://github.com/Yuqi-Han/healthcare-claims-analytics/actions)
 
 Why did plan payments rise in 2025? This independent study follows two years of fictional health plan enrollment and medical claims. It separates membership growth from cost per member, then breaks the change down by service use and average payment.
 
@@ -15,6 +15,8 @@ Why did plan payments rise in 2025? This independent study follows two years of 
 | Plan payments | $6,860,561.57 | $8,305,484.50 |
 | Paid per member per month (PMPM) | $260.50 | $272.71 |
 | Denial rate | 6.77% | 7.95% |
+
+**Enrollment explains 74.26% of the payment increase.** At 2024 PMPM, additional member months explain $1,073,004.75 of the $1,444,922.93 increase. Higher PMPM at 2025 enrollment accounts for the remaining $371,918.18. [Payment bridge](Tableau/PaymentBridge.csv)
 
 **Emergency use explains most of the $12.21 PMPM increase.** Emergency care contributed $10.26 PMPM, including $9.21 from higher utilization. Select North under Utilization. Paid emergency encounters rose from 305 to 575 per 1,000 member-years there. Review access to primary care and changes in case mix before proposing an intervention.
 
@@ -35,6 +37,7 @@ python excel_check.py
 ```
 
 - **Browser** — Open `output/index.html` offline. Use plan and region filters across six views. Data quality covers the entire two-year input by design.
+- **Tableau Desktop** — [Workbook guide](Tableau/README.md) · [Data checks](Tableau/Reconciliation.csv). Four dashboards cover plan performance, costs, denials and member spending. Run `python Tableau/verify.py` after `python claims.py` to compare packaged data against Power BI inputs. Desktop rendering and calculations still need verification.
 - **Power BI Desktop** — Extract the BI download, keep the folders together, open `PowerBI/Claims.pbip` and select Refresh. The open project uses PBIR report definitions and an import model with embedded Power Query tables. Four pages include annual review, service use, denials and members. Select one year for high-spend counts. The report can be saved locally as a PBIX after verification.
 - **Excel** — Open `data/ExcelCheck.csv` in Excel with a comma delimiter and English formula syntax. The last two rows compare independently grouped monthly facts with SQL. H26, H27, K26 and K27 should all be zero. Save as an Excel workbook to retain formulas after editing. This CSV is generated from trusted numeric demo inputs.
 - **Automated checks** — The workflow runs on Windows and Linux. Its Chromium job checks all 12 filter combinations and seven mobile-width views. To reproduce that optional check, install Playwright and its Chromium browser, then run `python test_claims.py`.
